@@ -1,0 +1,62 @@
+{
+  "dir": "rtl",
+  "lang": "ar",
+  "site": {
+    "name": "SHATHAYA LABS",
+    "tagline": "TOOLS • CREATE • DEVELOP",
+    "description": "منصة عربية تجمع أدوات عملية تعمل داخل متصفحك، بدون تسجيل وبدون إعلانات."
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "labs": "المختبرات",
+    "tools": "كل الأدوات",
+    "favorites": "مفضلتي",
+    "history": "السجل",
+    "settings": "الإعدادات",
+    "about": "عن المنصة",
+    "privacy": "الخصوصية",
+    "search": "بحث",
+    "search_placeholder": "ابحث عن أداة… (Ctrl+K)"
+  },
+  "home": {
+    "hero_title": "أدوات عملية بعقلية معمل",
+    "hero_subtitle": "170 أداة موزعة على 8 مختبرات، معظمها يعمل داخل متصفحك بالكامل.",
+    "ready_counter": "{done} من {total} أداة جاهزة",
+    "registered_counter": "{count} أداة مسجّلة",
+    "ready_now": "جاهزة: {count}",
+    "labs_title": "المختبرات الثمانية",
+    "privacy_strip": "كل الأدوات تعمل داخل متصفحك إلا ما يُذكر صراحة."
+  },
+  "tool": {
+    "local_badge": "معالجة محلية",
+    "server_badge": "معالجة على الخادم وحذف فوري",
+    "favorite_add": "إضافة إلى المفضلة",
+    "favorite_remove": "إزالة من المفضلة",
+    "copy": "نسخ",
+    "copied": "تم النسخ ✓",
+    "download": "تنزيل",
+    "clear": "مسح",
+    "run": "تنفيذ",
+    "related": "أدوات ذات صلة"
+  },
+  "common": {
+    "empty": "لا يوجد محتوى بعد.",
+    "not_found_title": "الصفحة غير موجودة",
+    "not_found_text": "الرابط الذي طلبته غير موجود أو تغيّر.",
+    "back_home": "العودة إلى الرئيسية",
+    "error_empty": "أدخل {name} أولاً.",
+    "error_invalid": "النص المدخل غير صالح كـ{name}. تحقق من {point} ثم أعد المحاولة.",
+    "error_size": "حجم الملف يتجاوز {limit}. جرّب ملفاً أصغر.",
+    "error_browser": "متصفحك لا يدعم هذه الأداة. جرّب متصفحاً حديثاً.",
+    "error_rate": "طلبات كثيرة في وقت قصير. انتظر لحظة ثم أعد المحاولة.",
+    "error_generic": "حدث خطأ غير متوقع. أعد المحاولة.",
+    "theme_to_dark": "التبديل إلى الوضع الليلي",
+    "theme_to_light": "التبديل إلى الوضع الفاتح",
+    "footer_privacy": "بياناتك تبقى على جهازك. لا حسابات، لا تتبع، لا إعلانات."
+  },
+  "status": {
+    "todo": "لم يبدأ",
+    "in-progress": "قيد العمل",
+    "done": "تم"
+  }
+}
