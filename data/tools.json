@@ -1,0 +1,4172 @@
+{
+  "version": 1,
+  "labs": [
+    {
+      "id": "develop",
+      "name_ar": "مختبر المطورين",
+      "name_en": "Developers Lab",
+      "icon": "lab-develop"
+    },
+    {
+      "id": "text",
+      "name_ar": "مختبر النصوص",
+      "name_en": "Text Lab",
+      "icon": "lab-text"
+    },
+    {
+      "id": "security",
+      "name_ar": "مختبر الأمان",
+      "name_en": "Security Lab",
+      "icon": "lab-security"
+    },
+    {
+      "id": "images",
+      "name_ar": "مختبر الصور",
+      "name_en": "Images Lab",
+      "icon": "lab-images"
+    },
+    {
+      "id": "pdf",
+      "name_ar": "مختبر PDF",
+      "name_en": "PDF Lab",
+      "icon": "lab-pdf"
+    },
+    {
+      "id": "design",
+      "name_ar": "مختبر التصميم",
+      "name_en": "Design Lab",
+      "icon": "lab-design"
+    },
+    {
+      "id": "calc",
+      "name_ar": "مختبر الحسابات",
+      "name_en": "Calculators Lab",
+      "icon": "lab-calc"
+    },
+    {
+      "id": "productivity",
+      "name_ar": "مختبر الإنتاجية",
+      "name_en": "Productivity Lab",
+      "icon": "lab-productivity"
+    }
+  ],
+  "tools": [
+    {
+      "id": "dev-001",
+      "slug": "json-formatter",
+      "name_ar": "منسّق ومصحّح JSON",
+      "name_en": "JSON Formatter",
+      "desc_ar": "تنسيق وتجميل والتحقق من صحة نصوص JSON مع تحديد موضع الخطأ",
+      "lab": "develop",
+      "kind": "format",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "جيسون",
+        "تنسيق",
+        "مصحح"
+      ],
+      "keywords_en": [
+        "json",
+        "format",
+        "validate"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-002",
+      "slug": "json-minify",
+      "name_ar": "مصغّر JSON",
+      "name_en": "JSON Minify",
+      "desc_ar": "ضغط نصوص JSON وإزالة الفراغات مع تقرير توفير الحجم",
+      "lab": "develop",
+      "kind": "format",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "جيسون",
+        "تصغير",
+        "ضغط"
+      ],
+      "keywords_en": [
+        "json",
+        "minify",
+        "compress"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-003",
+      "slug": "json-csv",
+      "name_ar": "محوّل JSON ⇄ CSV",
+      "name_en": "JSON to CSV Converter",
+      "desc_ar": "تحويل بين JSON ومصنفات CSV مع خيارات الفاصل والترميز",
+      "lab": "develop",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "جيسون",
+        "سي اس في",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "json",
+        "csv",
+        "convert"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-004",
+      "slug": "json-yaml",
+      "name_ar": "محوّل JSON ⇄ YAML",
+      "name_en": "JSON to YAML Converter",
+      "desc_ar": "تحويل بين JSON و YAML مع تحذيرات الميزات غير المدعومة",
+      "lab": "develop",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "جيسون",
+        "يامل",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "json",
+        "yaml",
+        "convert"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-005",
+      "slug": "json-escape",
+      "name_ar": "هروب/إلغاء هروب JSON",
+      "name_en": "JSON Escape Unescape",
+      "desc_ar": "تهريب نص ليصبح صالحاً داخل نص JSON والعكس",
+      "lab": "develop",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "هروب",
+        "جيسون",
+        "escape"
+      ],
+      "keywords_en": [
+        "json",
+        "escape",
+        "unescape"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-006",
+      "slug": "xml-formatter",
+      "name_ar": "منسّق XML",
+      "name_en": "XML Formatter",
+      "desc_ar": "تنسيق أكواد XML بمسافة بادئة قابلة للضبط وكشف أخطاء البنية",
+      "lab": "develop",
+      "kind": "format",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "اكس إم إل",
+        "تنسيق"
+      ],
+      "keywords_en": [
+        "xml",
+        "format",
+        "beautify"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-007",
+      "slug": "xml-json",
+      "name_ar": "محوّل XML ⇄ JSON",
+      "name_en": "XML to JSON Converter",
+      "desc_ar": "تحويل بين XML و JSON مع خيارات الصفات والعناصر الفارغة",
+      "lab": "develop",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "اكس إم إل",
+        "جيسون",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "xml",
+        "json",
+        "convert"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-008",
+      "slug": "html-formatter",
+      "name_ar": "منسّق HTML",
+      "name_en": "HTML Formatter",
+      "desc_ar": "تنسيق أكواد HTML وتنظيف الفراغات الزائدة",
+      "lab": "develop",
+      "kind": "format",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "html",
+        "تنسيق"
+      ],
+      "keywords_en": [
+        "html",
+        "format",
+        "beautify"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-009",
+      "slug": "css-format-minify",
+      "name_ar": "منسّق ومصغّر CSS",
+      "name_en": "CSS Format & Minify",
+      "desc_ar": "تنسيق أو تصغير أكواد CSS مع تقرير بالحجم",
+      "lab": "develop",
+      "kind": "format",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "css",
+        "تنسيق",
+        "تصغير"
+      ],
+      "keywords_en": [
+        "css",
+        "format",
+        "minify"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-010",
+      "slug": "js-minify",
+      "name_ar": "مصغّر JavaScript",
+      "name_en": "JavaScript Minifier",
+      "desc_ar": "إزالة التعليقات والفراغات من كود JS مع إخلاء مسؤولية حدود الأداة",
+      "lab": "develop",
+      "kind": "format",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "جافاسكربت",
+        "تصغير"
+      ],
+      "keywords_en": [
+        "javascript",
+        "js",
+        "minify"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-011",
+      "slug": "sql-formatter",
+      "name_ar": "منسّق SQL",
+      "name_en": "SQL Formatter",
+      "desc_ar": "تنسيق استعلامات SQL بالكلمات المفتاحية الكبيرة وتقسيم السطور",
+      "lab": "develop",
+      "kind": "format",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "سي كيو إل",
+        "تنسيق"
+      ],
+      "keywords_en": [
+        "sql",
+        "format",
+        "beautify"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-012",
+      "slug": "php-formatter",
+      "name_ar": "منسّق PHP",
+      "name_en": "PHP Formatter",
+      "desc_ar": "تنسيق كود PHP بمسافة بادئة موحّدة عبر تحليل Tokens",
+      "lab": "develop",
+      "kind": "format",
+      "engine": "php",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "بي إتش بي",
+        "تنسيق"
+      ],
+      "keywords_en": [
+        "php",
+        "format",
+        "beautify"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-013",
+      "slug": "base64",
+      "name_ar": "ترميز/فك Base64",
+      "name_en": "Base64 Encode Decode",
+      "desc_ar": "ترميز نص أو ملف صغير إلى Base64 وفكه بدعم UTF-8 الصحيح",
+      "lab": "develop",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "باز",
+        "ترميز"
+      ],
+      "keywords_en": [
+        "base64",
+        "encode",
+        "decode"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-014",
+      "slug": "url-encode",
+      "name_ar": "ترميز/فك URL",
+      "name_en": "URL Encoder Decoder",
+      "desc_ar": "ترميز النص بنسبة مئوية وفكه مع دعم component كامل",
+      "lab": "develop",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "رابط",
+        "ترميز",
+        "url"
+      ],
+      "keywords_en": [
+        "url",
+        "encode",
+        "decode",
+        "percent"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-015",
+      "slug": "html-entities",
+      "name_ar": "كيانات HTML",
+      "name_en": "HTML Entities Encoder",
+      "desc_ar": "تحويل النص إلى كيانات HTML مسماة أو عددية والعكس",
+      "lab": "develop",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        " html",
+        "كيانات"
+      ],
+      "keywords_en": [
+        "html",
+        "entities",
+        "encode"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-016",
+      "slug": "unicode-escape",
+      "name_ar": "هروب Unicode",
+      "name_en": "Unicode Escape",
+      "desc_ar": "تحويل النص إلى \\uXXXX و \\x مع دعم الأزواج النجمية",
+      "lab": "develop",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "يونيكود",
+        "هروب"
+      ],
+      "keywords_en": [
+        "unicode",
+        "escape",
+        "utf16"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-017",
+      "slug": "jwt-decoder",
+      "name_ar": "فاحص JWT",
+      "name_en": "JWT Decoder",
+      "desc_ar": "فك رأس وحمولة توكن JWT مع أزمنة الانتهاء وتحذير عدم التحقق من التوقيع",
+      "lab": "develop",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "jwt",
+        "توكن",
+        "تحليل"
+      ],
+      "keywords_en": [
+        "jwt",
+        "decode",
+        "token"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-018",
+      "slug": "hash-generator",
+      "name_ar": "مولّد الهاشات",
+      "name_en": "Hash Generator",
+      "desc_ar": "توليد MD5 و SHA-1 و SHA-256 و SHA-512 لنص دفعة واحدة",
+      "lab": "develop",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "هاش",
+        "تشفي",
+        "md5",
+        "sha"
+      ],
+      "keywords_en": [
+        "hash",
+        "md5",
+        "sha256"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-019",
+      "slug": "hmac-generator",
+      "name_ar": "مولّد HMAC",
+      "name_en": "HMAC Generator",
+      "desc_ar": "توليد HMAC-SHA256 و HMAC-SHA512 من رسالة ومفتاح",
+      "lab": "develop",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "hmac",
+        "مفتاح"
+      ],
+      "keywords_en": [
+        "hmac",
+        "sha",
+        "crypto"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-020",
+      "slug": "uuid-generator",
+      "name_ar": "مولّد UUID v4",
+      "name_en": "UUID v4 Generator",
+      "desc_ar": "توليد أعداد UUID v4 عشوائية دفعة مع نسخ الكل",
+      "lab": "develop",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "uuid",
+        "معرف",
+        "عشوائي"
+      ],
+      "keywords_en": [
+        "uuid",
+        "guid",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-021",
+      "slug": "ulid-generator",
+      "name_ar": "مولّد ULID",
+      "name_en": "ULID Generator",
+      "desc_ar": "توليد معرّف ULID مرتب زمنياً مع شرح مكوناته",
+      "lab": "develop",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "ulid",
+        "معرف"
+      ],
+      "keywords_en": [
+        "ulid",
+        "id",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-022",
+      "slug": "timestamp-converter",
+      "name_ar": "محوّل الطوابع الزمنية",
+      "name_en": "Timestamp Converter",
+      "desc_ar": "تحويل Unix ثوانٍ/مللي ثانية إلى تاريخ بشري والعكس مع المناطق الزمنية",
+      "lab": "develop",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "وقت",
+        "طابع زمني",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "timestamp",
+        "unix",
+        "time",
+        "convert"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-023",
+      "slug": "cron-explainer",
+      "name_ar": "محلّل Cron",
+      "name_en": "Cron Explainer",
+      "desc_ar": "شرح تعبير cron بالعربية وعرض المواعيد الخمسة القادمة",
+      "lab": "develop",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "cron",
+        "جدولة"
+      ],
+      "keywords_en": [
+        "cron",
+        "schedule",
+        "expression"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-024",
+      "slug": "regex-tester",
+      "name_ar": "مختبر Regex",
+      "name_en": "Regex Tester",
+      "desc_ar": "تجربة أنماطRegex مع تظليل التطابقات والمجموعات وشرح العناصر",
+      "lab": "develop",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "regex",
+        "تعبير منتظم"
+      ],
+      "keywords_en": [
+        "regex",
+        "regexp",
+        "test"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-025",
+      "slug": "text-diff",
+      "name_ar": "مقارن النصوص (Diff)",
+      "name_en": "Text Diff",
+      "desc_ar": "مقارنة نصين وإظهار السطور المضافة والمحذوفة بترميز لوني",
+      "lab": "develop",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "مقارنة",
+        "diff"
+      ],
+      "keywords_en": [
+        "diff",
+        "compare",
+        "difference"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-026",
+      "slug": "markdown-preview",
+      "name_ar": "معاين Markdown",
+      "name_en": "Markdown Preview",
+      "desc_ar": "معاينة حيّة لـ Markdown كنص منسّق مع تحميل الملف",
+      "lab": "develop",
+      "kind": "format",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "ماركداون",
+        "معاينة"
+      ],
+      "keywords_en": [
+        "markdown",
+        "preview",
+        "md"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-027",
+      "slug": "http-status",
+      "name_ar": "مرجع أكواد HTTP",
+      "name_en": "HTTP Status Codes",
+      "desc_ar": "بحث برقم أو كلمة عن أكواد HTTP ووصفها واستخدامها الشائع",
+      "lab": "develop",
+      "kind": "reference",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "http",
+        "أكواد",
+        "مرجع"
+      ],
+      "keywords_en": [
+        "http",
+        "status",
+        "codes",
+        "reference"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-028",
+      "slug": "mime-types",
+      "name_ar": "مرجع أنواع MIME",
+      "name_en": "MIME Types Reference",
+      "desc_ar": "بحث بامتداد ملف أو نوع عن المطابقات في أنواع MIME",
+      "lab": "develop",
+      "kind": "reference",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "mime",
+        "امتداد",
+        "مرجع"
+      ],
+      "keywords_en": [
+        "mime",
+        "types",
+        "extension"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-029",
+      "slug": "ascii-table",
+      "name_ar": "جدول ASCII/Unicode",
+      "name_en": "ASCII / Unicode Table",
+      "desc_ar": "جدول تفاعلي للحروف مع البحث وقيمة كل حرف بالنظم المختلفة",
+      "lab": "develop",
+      "kind": "reference",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "ascii",
+        "unicode",
+        "جدول"
+      ],
+      "keywords_en": [
+        "ascii",
+        "unicode",
+        "table",
+        "charset"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dev-030",
+      "slug": "query-parser",
+      "name_ar": "محلّل Query String",
+      "name_en": "Query String Parser",
+      "desc_ar": "تحليل رابط أو نص إلى جدول وسائط وإعادة بناء الرابط",
+      "lab": "develop",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "query",
+        "رابط",
+        "وسائط"
+      ],
+      "keywords_en": [
+        "query",
+        "string",
+        "url",
+        "params"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-001",
+      "slug": "word-counter",
+      "name_ar": "عدّاد الكلمات والحروف",
+      "name_en": "Word Counter",
+      "desc_ar": "عدّ الكلمات والحروف والجمل والفقرات وزمن القراءة لنص",
+      "lab": "text",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "عدّ",
+        "كلمات",
+        "حروف"
+      ],
+      "keywords_en": [
+        "word",
+        "counter",
+        "count",
+        "words"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-002",
+      "slug": "case-converter",
+      "name_ar": "محوّل حالة الأحرف",
+      "name_en": "Case Converter",
+      "desc_ar": "تحويل النص إلى أحرف كبيرة أو صغيرة أو عناوين أو camelCase وغيرها",
+      "lab": "text",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "أحرف",
+        "حالة",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "case",
+        "upper",
+        "lower",
+        "convert"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-003",
+      "slug": "remove-tashkeel",
+      "name_ar": "مزيل التشكيل",
+      "name_en": "Arabic Tashkeel Remover",
+      "desc_ar": "إزالة تشكيل النص العربي مع حفظ علامات الوقف اختيارياً",
+      "lab": "text",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "عربي",
+        "تشكيل",
+        "تنسيق"
+      ],
+      "keywords_en": [
+        "arabic",
+        "tashkeel",
+        "diacritics"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-004",
+      "slug": "arabic-normalizer",
+      "name_ar": "موحّد النص العربي",
+      "name_en": "Arabic Normalizer",
+      "desc_ar": "توحيد أ/إ/آ إلى ا و ة إلى ه و ى إلى ي مع إزالة التطويل",
+      "lab": "text",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "عربي",
+        "توحيد",
+        "تطبيع"
+      ],
+      "keywords_en": [
+        "arabic",
+        "normalize",
+        "normalise"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-005",
+      "slug": "remove-line-breaks",
+      "name_ar": "مزيل فواصل الأسطر",
+      "name_en": "Remove Line Breaks",
+      "desc_ar": "دمج أسطر النص في سطر واحد أو فقرات مع إبقاء الفاصل المطلوب",
+      "lab": "text",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "أسطر",
+        "فواصل",
+        "دمج"
+      ],
+      "keywords_en": [
+        "line",
+        "breaks",
+        "remove",
+        "join"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-006",
+      "slug": "dedupe-lines",
+      "name_ar": "مزيل التكرار في السطور",
+      "name_en": "Dedupe Lines",
+      "desc_ar": "إبقاء سطر فريد لكل قيمة من قائمة مع عدّ المكررات",
+      "lab": "text",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "تكرار",
+        "أسطر",
+        "فريد"
+      ],
+      "keywords_en": [
+        "dedupe",
+        "lines",
+        "unique",
+        "remove",
+        "duplicates"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-007",
+      "slug": "sort-lines",
+      "name_ar": "مرتب السطور",
+      "name_en": "Sort Lines",
+      "desc_ar": "ترتيب أسطر قائمة أبجدياً أو عكسياً أو بالطول أو خلطاً",
+      "lab": "text",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "ترتيب",
+        "أسطر",
+        "أبجدي"
+      ],
+      "keywords_en": [
+        "sort",
+        "lines",
+        "order"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-008",
+      "slug": "reverse-text",
+      "name_ar": "عاكس النص",
+      "name_en": "Reverse Text",
+      "desc_ar": "عكس النص حروفياً أو كلمة بكلمة مع مراعاة اتجاه RTL",
+      "lab": "text",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "عكس",
+        "نص"
+      ],
+      "keywords_en": [
+        "reverse",
+        "text"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-009",
+      "slug": "slug-generator",
+      "name_ar": "مولّد Slug",
+      "name_en": "Slug Generator",
+      "desc_ar": "تحويل عنوان عربي أو لاتيني إلى رابط slug نظيف",
+      "lab": "text",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "slug",
+        "رابط",
+        "عنوان"
+      ],
+      "keywords_en": [
+        "slug",
+        "permalink",
+        "url"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-010",
+      "slug": "text-binary",
+      "name_ar": "نص ⇄ ثنائي",
+      "name_en": "Text to Binary",
+      "desc_ar": "تحويل النص إلى بتات وثماني وست عشري بترميز UTF-8 والعكس",
+      "lab": "text",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "ثنائي",
+        "بتات",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "binary",
+        "text",
+        "convert",
+        "bits"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-011",
+      "slug": "morse-code",
+      "name_ar": "شفرة مورس",
+      "name_en": "Morse Code",
+      "desc_ar": "تحويل النص إلى شفرة مورس وفكها مع مكافئ للحروف العربية",
+      "lab": "text",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "مورس",
+        "شفرة"
+      ],
+      "keywords_en": [
+        "morse",
+        "code",
+        "encoder"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-012",
+      "slug": "rot13",
+      "name_ar": "ROT13",
+      "name_en": "ROT13 Cipher",
+      "desc_ar": "تشفير أو فك نص لاتيني بإزاحة ROT13",
+      "lab": "text",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "rot13",
+        "تشفير"
+      ],
+      "keywords_en": [
+        "rot13",
+        "cipher",
+        "encode"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-013",
+      "slug": "caesar-cipher",
+      "name_ar": "تشفير قيصر",
+      "name_en": "Caesar Cipher",
+      "desc_ar": "تشفير أو فك نص لاتيني بإزاحة محددة",
+      "lab": "text",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "قيصر",
+        "تشفير"
+      ],
+      "keywords_en": [
+        "caesar",
+        "cipher",
+        "shift"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-014",
+      "slug": "find-replace",
+      "name_ar": "بحث واستبدال",
+      "name_en": "Find and Replace",
+      "desc_ar": "بحث نص أو تعبير منتظم واستبداله مع عدّ الاستبدالات",
+      "lab": "text",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "بحث",
+        "استبدال"
+      ],
+      "keywords_en": [
+        "find",
+        "replace",
+        "search"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-015",
+      "slug": "prefix-suffix",
+      "name_ar": "بادئة/لاحقة السطور",
+      "name_en": "Prefix Suffix Lines",
+      "desc_ar": "إضافة بادئة أو لاحقة إلى كل سطر من قائمة",
+      "lab": "text",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "بادئة",
+        "لاحقة",
+        "أسطر"
+      ],
+      "keywords_en": [
+        "prefix",
+        "suffix",
+        "lines"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-016",
+      "slug": "number-lines",
+      "name_ar": "ترقيم السطور",
+      "name_en": "Number Lines",
+      "desc_ar": "ترقيم أسطر نص ببداية وخطوة وصيغة قابلة للضبط",
+      "lab": "text",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "ترقيم",
+        "أسطر"
+      ],
+      "keywords_en": [
+        "number",
+        "lines",
+        "enumerate"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-017",
+      "slug": "trim-lines",
+      "name_ar": "قاطع الفراغات",
+      "name_en": "Trim Lines",
+      "desc_ar": "تنظيف فراغات بداية ونهاية كل سطر وإزالة الأسطر الفارغة",
+      "lab": "text",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "فراغات",
+        "تنظيف",
+        "أسطر"
+      ],
+      "keywords_en": [
+        "trim",
+        "lines",
+        "whitespace",
+        "clean"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-018",
+      "slug": "char-frequency",
+      "name_ar": "تكرّر الحروف",
+      "name_en": "Character Frequency",
+      "desc_ar": "جدول تكرار الحروف في النص مع النسب المئوية",
+      "lab": "text",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "تكرار",
+        "حروف",
+        "إحصاء"
+      ],
+      "keywords_en": [
+        "character",
+        "frequency",
+        "count"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-019",
+      "slug": "keyword-density",
+      "name_ar": "كثافة الكلمات المفتاحية",
+      "name_en": "Keyword Density",
+      "desc_ar": "أهم الكلمات في النص بنسبها بعد إزالة كلمات الوقف",
+      "lab": "text",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "كلمات مفتاحية",
+        "كثافة",
+        "seo"
+      ],
+      "keywords_en": [
+        "keyword",
+        "density",
+        "seo",
+        "frequency"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-020",
+      "slug": "palindrome-checker",
+      "name_ar": "فاحص المتناظر",
+      "name_en": "Palindrome Checker",
+      "desc_ar": "التحقق مما إذا كان النص مقروءاً من الطرفين بعد تجاهل التشكيل والمسافات",
+      "lab": "text",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "متناظر",
+        "بالندروم"
+      ],
+      "keywords_en": [
+        "palindrome",
+        "check"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-021",
+      "slug": "strip-html",
+      "name_ar": "مزيل وسوم HTML",
+      "name_en": "Strip HTML Tags",
+      "desc_ar": "استخراج النص الخام من كود HTML بإزالة كل الوسوم",
+      "lab": "text",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "html",
+        "وسوم",
+        "إزالة"
+      ],
+      "keywords_en": [
+        "html",
+        "strip",
+        "tags",
+        "text"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-022",
+      "slug": "html-to-markdown",
+      "name_ar": "HTML → Markdown",
+      "name_en": "HTML to Markdown",
+      "desc_ar": "تحويل كود HTML إلى Markdown نظيف",
+      "lab": "text",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "html",
+        "ماركداون",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "html",
+        "markdown",
+        "convert"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-023",
+      "slug": "markdown-to-html",
+      "name_ar": "Markdown → HTML",
+      "name_en": "Markdown to HTML",
+      "desc_ar": "تحويل نص Markdown إلى HTML نظيف مع تحميل",
+      "lab": "text",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "ماركداون",
+        "html",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "markdown",
+        "html",
+        "convert"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-024",
+      "slug": "zero-width-cleaner",
+      "name_ar": "منظّف الأحرف الخفية",
+      "name_en": "Zero Width Cleaner",
+      "desc_ar": "إزالة الأحرف غير المرئية U+200B إلى U+200F وغيرها مع تقرير",
+      "lab": "text",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "أحرف خفية",
+        "تنظيف",
+        "zero width"
+      ],
+      "keywords_en": [
+        "zero",
+        "width",
+        "cleaner",
+        "invisible"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "txt-025",
+      "slug": "random-words",
+      "name_ar": "مولّد كلمات عشوائية",
+      "name_en": "Random Words Generator",
+      "desc_ar": "توليد كلمات عشوائية عربية أو إنجليزية من قوائم محلية",
+      "lab": "text",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "كلمات",
+        "عشوائي",
+        "مولد"
+      ],
+      "keywords_en": [
+        "random",
+        "words",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-001",
+      "slug": "password-generator",
+      "name_ar": "مولّد كلمات المرور",
+      "name_en": "Password Generator",
+      "desc_ar": "توليد كلمات مرور قوية بأطوال وفئات محارف قابلة للضبط",
+      "lab": "security",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "كلمة مرور",
+        "باسورد",
+        "عشوائي"
+      ],
+      "keywords_en": [
+        "password",
+        "generator",
+        "random"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-002",
+      "slug": "password-strength",
+      "name_ar": "محلّل قوة كلمة المرور",
+      "name_en": "Password Strength Checker",
+      "desc_ar": "تقييم قوة كلمة مرور محلياً مع أسباب الضعف دون إرسالها",
+      "lab": "security",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "كلمة مرور",
+        "قوة",
+        "أمان"
+      ],
+      "keywords_en": [
+        "password",
+        "strength",
+        "checker"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-003",
+      "slug": "password-entropy",
+      "name_ar": "حاسبة العشوائية",
+      "name_en": "Password Entropy Calculator",
+      "desc_ar": "حساب بتات العشوائية التقديرية وزمن الكسر الافتراضي لكلمة مرور",
+      "lab": "security",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "عشوائية",
+        "إنتروبي",
+        "كلمة مرور"
+      ],
+      "keywords_en": [
+        "entropy",
+        "password",
+        "bits"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-004",
+      "slug": "passphrase-generator",
+      "name_ar": "مولّد عبارات المرور",
+      "name_en": "Passphrase Generator",
+      "desc_ar": "توليد عبارات مرور من كلمات قائمة محلية بفاصل قابل للاختيار",
+      "lab": "security",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "عبارة مرور",
+        "عبارة سر",
+        "كلمات"
+      ],
+      "keywords_en": [
+        "passphrase",
+        "password",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-005",
+      "slug": "pin-generator",
+      "name_ar": "مولّد PIN",
+      "name_en": "PIN Generator",
+      "desc_ar": "توليد أرقام PIN عشوائية آمنة بأطوال من 4 إلى 12",
+      "lab": "security",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "pin",
+        "رقم سري"
+      ],
+      "keywords_en": [
+        "pin",
+        "generator",
+        "random"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-006",
+      "slug": "wpa-key",
+      "name_ar": "مولّد مفاتيح WPA",
+      "name_en": "WPA Key Generator",
+      "desc_ar": "توليد مفاتيح شبكة WiFi عشوائية آمنة",
+      "lab": "security",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "wifi",
+        "wpa",
+        "مفتاح"
+      ],
+      "keywords_en": [
+        "wpa",
+        "wifi",
+        "key",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-007",
+      "slug": "random-string",
+      "name_ar": "مولّد نص عشوائي",
+      "name_en": "Random String Generator",
+      "desc_ar": "توليد نص عشوائي بمجموعة محارف قابلة للاختيار وبلا محارف ملتبسة",
+      "lab": "security",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "نص عشوائي",
+        "حروف"
+      ],
+      "keywords_en": [
+        "random",
+        "string",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-008",
+      "slug": "random-bytes",
+      "name_ar": "مولّد بايتات عشوائية",
+      "name_en": "Random Bytes Generator",
+      "desc_ar": "توليد بايتات عشوائية بصيغ HEX و Base64 والثنائي",
+      "lab": "security",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "بايتات",
+        "عشوائي"
+      ],
+      "keywords_en": [
+        "random",
+        "bytes",
+        "hex",
+        "base64"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-009",
+      "slug": "salt-generator",
+      "name_ar": "مولّد Salt",
+      "name_en": "Salt Generator",
+      "desc_ar": "توليد قيم ملح عشوائية بالبتات المطلوب بصيغ HEX و Base64",
+      "lab": "security",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "salt",
+        "ملح"
+      ],
+      "keywords_en": [
+        "salt",
+        "generator",
+        "crypto"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-010",
+      "slug": "aes-encrypt",
+      "name_ar": "تشفير نص AES-GCM",
+      "name_en": "AES-GCM Encrypt",
+      "desc_ar": "تشفير نص بكلمة سر عبر AES-GCM مع ملح و IV مدمجين",
+      "lab": "security",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "تشفير",
+        "أيس",
+        "أمان"
+      ],
+      "keywords_en": [
+        "aes",
+        "encrypt",
+        "gcm",
+        "crypto"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-011",
+      "slug": "aes-decrypt",
+      "name_ar": "فك تشفير AES-GCM",
+      "name_en": "AES-GCM Decrypt",
+      "desc_ar": "فك تشفير نص مشفر بـ AES-GCM مع رسائل خطأ واضحة",
+      "lab": "security",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "فك تشفير",
+        "أيس"
+      ],
+      "keywords_en": [
+        "aes",
+        "decrypt",
+        "gcm"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-012",
+      "slug": "bcrypt-hash",
+      "name_ar": "هاشر bcrypt",
+      "name_en": "Bcrypt Hasher",
+      "desc_ar": "إنشاء هاش bcrypt لكلمة مرور والتحقق منها على الخادم بحذف فوري",
+      "lab": "security",
+      "kind": "generate",
+      "engine": "php",
+      "privacy": "server",
+      "share_state": false,
+      "keywords_ar": [
+        "bcrypt",
+        "هاش",
+        "كلمة مرور"
+      ],
+      "keywords_en": [
+        "bcrypt",
+        "hash",
+        "password"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-013",
+      "slug": "file-checksum",
+      "name_ar": "بصمة ملف",
+      "name_en": "File Checksum",
+      "desc_ar": "حساب SHA-256 و SHA-1 و MD5 لملف داخل المتصفح للمقارنة",
+      "lab": "security",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "بصمة",
+        "ملف",
+        "هاش"
+      ],
+      "keywords_en": [
+        "checksum",
+        "file",
+        "sha256",
+        "md5"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-014",
+      "slug": "crc32",
+      "name_ar": "حاسبة CRC32",
+      "name_en": "CRC32 Calculator",
+      "desc_ar": "حساب قيمة CRC32 لنص أو ملف بخوارزمية مكتوبة داخل المشروع",
+      "lab": "security",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "crc32",
+        "تحقق"
+      ],
+      "keywords_en": [
+        "crc32",
+        "checksum"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-015",
+      "slug": "totp-generator",
+      "name_ar": "مولّد TOTP",
+      "name_en": "TOTP Generator",
+      "desc_ar": "توليد رموز المصادقة ثنائية العامل وفق RFC 6238 مع مؤقت صلاحية",
+      "lab": "security",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "totp",
+        "مصادقة",
+        "2fa"
+      ],
+      "keywords_en": [
+        "totp",
+        "2fa",
+        "otp",
+        "authenticator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-016",
+      "slug": "data-masker",
+      "name_ar": "مُخفِي البيانات الحساسة",
+      "name_en": "Data Masker",
+      "desc_ar": "إخفاء الإيميلات وأرقام البطاقات والهواتف بنقوش مع تقرير بالعدد",
+      "lab": "security",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "إخفاء",
+        "بيانات",
+        "خصوصية"
+      ],
+      "keywords_en": [
+        "mask",
+        "data",
+        "privacy",
+        "anonymous"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-017",
+      "slug": "email-validator",
+      "name_ar": "فاحص الإيميل",
+      "name_en": "Email Validator",
+      "desc_ar": "التحقق من صيغة البريد وكشف النطاقات المؤقتة بقائمة محلية",
+      "lab": "security",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "إيميل",
+        "بريد",
+        "تحقق"
+      ],
+      "keywords_en": [
+        "email",
+        "validator",
+        "validate"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-018",
+      "slug": "mac-formatter",
+      "name_ar": "فاحص/منسّق MAC",
+      "name_en": "MAC Address Formatter",
+      "desc_ar": "تحقق من عناوين MAC وتنسيقها وإظهار العلامة التجارية من جدول OUI محلي",
+      "lab": "security",
+      "kind": "format",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "mac",
+        "عنوان",
+        "شبكة"
+      ],
+      "keywords_en": [
+        "mac",
+        "address",
+        "oui",
+        "formatter"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-019",
+      "slug": "hash-identifier",
+      "name_ar": "معرّف الهاش (استدلالي)",
+      "name_en": "Hash Identifier",
+      "desc_ar": "التخمين المحتمل لنوع هاش حسب طوله ومحارفه مع إخلاء مسؤولية",
+      "lab": "security",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "هاش",
+        "معرف",
+        "تشخيص"
+      ],
+      "keywords_en": [
+        "hash",
+        "identifier",
+        "detect"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "sec-020",
+      "slug": "hash-compare",
+      "name_ar": "مقارن هاشين",
+      "name_en": "Hash Compare",
+      "desc_ar": "مقارنة هاشين بتطابق زمني ثابت بلا تسريب معلومات",
+      "lab": "security",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "هاش",
+        "مقارنة"
+      ],
+      "keywords_en": [
+        "hash",
+        "compare",
+        "timing"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-001",
+      "slug": "image-compressor",
+      "name_ar": "ضاغط الصور",
+      "name_en": "Image Compressor",
+      "desc_ar": "ضغط صور PNG و JPEG و WebP بجودة متغيرة ومقارنة الحجم قبل وبعد",
+      "lab": "images",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "ضغط",
+        "صور",
+        "تقليل"
+      ],
+      "keywords_en": [
+        "image",
+        "compress",
+        "optimizer"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-002",
+      "slug": "image-resizer",
+      "name_ar": "مقيّس الصور",
+      "name_en": "Image Resizer",
+      "desc_ar": "تغيير أبعاد الصور بالبكسل أو السنتيمتر مع حفظ النسبة",
+      "lab": "images",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "تحجيم",
+        "صور",
+        "أبعاد"
+      ],
+      "keywords_en": [
+        "image",
+        "resize",
+        "resize",
+        "dimensions"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-003",
+      "slug": "image-cropper",
+      "name_ar": "قاطع الصور",
+      "name_en": "Image Cropper",
+      "desc_ar": "قص صورة بمنطقة محددة بالسحب وتنزيل النتيجة",
+      "lab": "images",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "قص",
+        "صور"
+      ],
+      "keywords_en": [
+        "image",
+        "crop",
+        "cutter"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-004",
+      "slug": "image-rotate-flip",
+      "name_ar": "دوّار وقالب الصور",
+      "name_en": "Rotate & Flip Image",
+      "desc_ar": "تدوير صورة 90 أو 180 أو 270 درجة وانعكاسها أفقياً أو رأسياً",
+      "lab": "images",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "تدوير",
+        "انعكاس",
+        "صور"
+      ],
+      "keywords_en": [
+        "image",
+        "rotate",
+        "flip"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-005",
+      "slug": "image-converter",
+      "name_ar": "محوّل صيغ الصور",
+      "name_en": "Image Format Converter",
+      "desc_ar": "تحويل صور بين PNG و JPEG و WebP مع خلفية للشفافية",
+      "lab": "images",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "تحويل",
+        "صور",
+        "صيغ"
+      ],
+      "keywords_en": [
+        "image",
+        "convert",
+        "png",
+        "jpeg",
+        "webp"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-006",
+      "slug": "image-to-base64",
+      "name_ar": "صورة → Base64",
+      "name_en": "Image to Base64",
+      "desc_ar": "تحويل صورة إلى Data URI مع وسم img جاهز وحجم الناتج",
+      "lab": "images",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "صورة",
+        "باز",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "image",
+        "base64",
+        "data",
+        "uri"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-007",
+      "slug": "base64-to-image",
+      "name_ar": "Base64 → صورة",
+      "name_en": "Base64 to Image",
+      "desc_ar": "استعادة صورة من Data Base64 مع معاينة وتنزيل",
+      "lab": "images",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "باز",
+        "صورة",
+        "استعادة"
+      ],
+      "keywords_en": [
+        "base64",
+        "image",
+        "decode"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-008",
+      "slug": "favicon-generator",
+      "name_ar": "مولّد حزمة Favicon",
+      "name_en": "Favicon Generator",
+      "desc_ar": "توليد مقاسات favicon متعددة وحزمة ZIP ووسم HTML من صورة مربعة",
+      "lab": "images",
+      "kind": "generate",
+      "engine": "lib",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "favicon",
+        "أيقونة",
+        "موقع"
+      ],
+      "keywords_en": [
+        "favicon",
+        "icon",
+        "zip",
+        "html"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-009",
+      "slug": "placeholder-generator",
+      "name_ar": "مولّد صور بديلة",
+      "name_en": "Placeholder Image Generator",
+      "desc_ar": "توليد صور بديلة بأبعاد وألوان ونص بصيغة SVG أو PNG",
+      "lab": "images",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "صورة بديلة",
+        "placeholder"
+      ],
+      "keywords_en": [
+        "placeholder",
+        "image",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-010",
+      "slug": "image-color-picker",
+      "name_ar": "منتقي الألوان من صورة",
+      "name_en": "Image Color Picker",
+      "desc_ar": "اختيار لون أي بكسل من صورة بقيم HEX و RGB",
+      "lab": "images",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "ألوان",
+        "منتقي",
+        "صورة"
+      ],
+      "keywords_en": [
+        "color",
+        "picker",
+        "image",
+        "eyedropper"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-011",
+      "slug": "palette-extractor",
+      "name_ar": "مستخرج لوحة الألوان",
+      "name_en": "Palette Extractor",
+      "desc_ar": "استخراج الألوان السائدة من صورة في لوحة 5 إلى 10 ألوان",
+      "lab": "images",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "ألوان",
+        "لوحة",
+        "صورة"
+      ],
+      "keywords_en": [
+        "palette",
+        "colors",
+        "extract",
+        "image"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-012",
+      "slug": "image-grayscale",
+      "name_ar": "صورة رمادية",
+      "name_en": "Grayscale Image",
+      "desc_ar": "تحويل صورة إلى تدرج رمادي بشدة قابلة للضبط",
+      "lab": "images",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "رمادي",
+        "صور"
+      ],
+      "keywords_en": [
+        "grayscale",
+        "gray",
+        "image"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-013",
+      "slug": "image-blur",
+      "name_ar": "ضبابي الصور",
+      "name_en": "Blur Image",
+      "desc_ar": "تمويه صورة بشعاع قابل للضبط",
+      "lab": "images",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "ضبابي",
+        "تمويه",
+        "صور"
+      ],
+      "keywords_en": [
+        "blur",
+        "image",
+        "filter"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-014",
+      "slug": "image-brightness-contrast",
+      "name_ar": "سطوع وتباين",
+      "name_en": "Brightness & Contrast",
+      "desc_ar": "تعديل سطوع وتباين صورة بمعاينة حيّة",
+      "lab": "images",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "سطوع",
+        "تباين",
+        "صور"
+      ],
+      "keywords_en": [
+        "brightness",
+        "contrast",
+        "image"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-015",
+      "slug": "image-saturation-hue",
+      "name_ar": "تشبع وصبغة",
+      "name_en": "Saturation & Hue",
+      "desc_ar": "تعديل تشبع الألوان ودرجة الصبغة في صورة",
+      "lab": "images",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "تشبع",
+        "صبغة",
+        "ألوان"
+      ],
+      "keywords_en": [
+        "saturation",
+        "hue",
+        "image"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-016",
+      "slug": "watermark-adder",
+      "name_ar": "مضاف العلامة المائية",
+      "name_en": "Watermark Adder",
+      "desc_ar": "إضافة علامة مائية نصية أو صورية بصورة بموضع وشفافية",
+      "lab": "images",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "علامة مائية",
+        "صور"
+      ],
+      "keywords_en": [
+        "watermark",
+        "image",
+        "add"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-017",
+      "slug": "qr-generator",
+      "name_ar": "مولّد رمز QR",
+      "name_en": "QR Code Generator",
+      "desc_ar": "توليد رمز QR لنص أو رابط أو إيميل أو واي فاي مع تصحيح خطأ وتنزيل",
+      "lab": "images",
+      "kind": "generate",
+      "engine": "lib",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "qr",
+        "باركود",
+        "رمز"
+      ],
+      "keywords_en": [
+        "qr",
+        "code",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-018",
+      "slug": "qr-reader",
+      "name_ar": "قارئ رمز QR",
+      "name_en": "QR Code Reader",
+      "desc_ar": "قراءة محتوى رمز QR من صورة داخل المتصفح",
+      "lab": "images",
+      "kind": "analyze",
+      "engine": "lib",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "qr",
+        "قارئ",
+        "رمز"
+      ],
+      "keywords_en": [
+        "qr",
+        "reader",
+        "scan",
+        "decode"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-019",
+      "slug": "exif-viewer",
+      "name_ar": "عارض بيانات EXIF",
+      "name_en": "EXIF Viewer",
+      "desc_ar": "عرض بيانات كاميرا وصورة JPEG دون إظهار الإحداثيات إلا بطلب صريح",
+      "lab": "images",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "exif",
+        "بيانات",
+        "صورة"
+      ],
+      "keywords_en": [
+        "exif",
+        "metadata",
+        "image"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-020",
+      "slug": "image-info",
+      "name_ar": "معلومات الصورة",
+      "name_en": "Image Info",
+      "desc_ar": "عرض أبعاد وحجم ونوع ونسبة صورة مع اقتراح ضغط",
+      "lab": "images",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "معلومات",
+        "صورة",
+        "أبعاد"
+      ],
+      "keywords_en": [
+        "image",
+        "info",
+        "metadata",
+        "size"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-021",
+      "slug": "svg-optimizer",
+      "name_ar": "منظّف SVG",
+      "name_en": "SVG Optimizer",
+      "desc_ar": "إزالة بيانات المحرر والتعليقات والفراغات من ملفات SVG مع تقرير توفير",
+      "lab": "images",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "svg",
+        "تنظيف",
+        "ضغط"
+      ],
+      "keywords_en": [
+        "svg",
+        "optimize",
+        "clean"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "img-022",
+      "slug": "svg-to-png",
+      "name_ar": "SVG → PNG",
+      "name_en": "SVG to PNG",
+      "desc_ar": "تحويل ملف SVG إلى PNG بأي مقاس مع دعم خلفية شفافة",
+      "lab": "images",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "svg",
+        "png",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "svg",
+        "png",
+        "convert"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "pdf-001",
+      "slug": "pdf-merge",
+      "name_ar": "دمج PDF",
+      "name_en": "Merge PDF",
+      "desc_ar": "دمج ملفين أو أكثر من PDF في ملف واحد بترتيب قابل للسحب",
+      "lab": "pdf",
+      "kind": "edit",
+      "engine": "lib",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "pdf",
+        "دمج"
+      ],
+      "keywords_en": [
+        "pdf",
+        "merge",
+        "combine"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "pdf-002",
+      "slug": "pdf-split",
+      "name_ar": "تقسيم PDF",
+      "name_en": "Split PDF",
+      "desc_ar": "تقسيم ملف PDF إلى ملفات مستقلة حسب نطاقات الصفحات",
+      "lab": "pdf",
+      "kind": "edit",
+      "engine": "lib",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "pdf",
+        "تقسيم"
+      ],
+      "keywords_en": [
+        "pdf",
+        "split",
+        "separator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "pdf-003",
+      "slug": "pdf-extract",
+      "name_ar": "استخراج صفحات",
+      "name_en": "Extract PDF Pages",
+      "desc_ar": "استخراج صفحات أو نطاقات محددة إلى ملف PDF جديد",
+      "lab": "pdf",
+      "kind": "edit",
+      "engine": "lib",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "pdf",
+        "صفحات",
+        "استخراج"
+      ],
+      "keywords_en": [
+        "pdf",
+        "extract",
+        "pages"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "pdf-004",
+      "slug": "pdf-delete",
+      "name_ar": "حذف صفحات",
+      "name_en": "Delete PDF Pages",
+      "desc_ar": "إنشاء ملف PDF بدون الصفحات المحددة",
+      "lab": "pdf",
+      "kind": "edit",
+      "engine": "lib",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "pdf",
+        "حذف",
+        "صفحات"
+      ],
+      "keywords_en": [
+        "pdf",
+        "delete",
+        "pages"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "pdf-005",
+      "slug": "pdf-reorder",
+      "name_ar": "إعادة ترتيب الصفحات",
+      "name_en": "Reorder PDF Pages",
+      "desc_ar": "إعادة ترتيب صفحات PDF بالسحب وإفلات قبل التنزيل",
+      "lab": "pdf",
+      "kind": "edit",
+      "engine": "lib",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "pdf",
+        "ترتيب",
+        "صفحات"
+      ],
+      "keywords_en": [
+        "pdf",
+        "reorder",
+        "pages",
+        "sort"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "pdf-006",
+      "slug": "pdf-rotate",
+      "name_ar": "تدوير صفحات",
+      "name_en": "Rotate PDF Pages",
+      "desc_ar": "تدوير صفحات PDF بزاوية دائمة 90 أو 180 أو 270",
+      "lab": "pdf",
+      "kind": "edit",
+      "engine": "lib",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "pdf",
+        "تدوير",
+        "صفحات"
+      ],
+      "keywords_en": [
+        "pdf",
+        "rotate",
+        "pages"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "pdf-007",
+      "slug": "pdf-to-images",
+      "name_ar": "PDF → صور",
+      "name_en": "PDF to Images",
+      "desc_ar": "تحويل صفحات PDF إلى صور PNG بدقة قابلة للضبط",
+      "lab": "pdf",
+      "kind": "convert",
+      "engine": "lib",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "pdf",
+        "صور",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "pdf",
+        "images",
+        "png",
+        "convert"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "pdf-008",
+      "slug": "images-to-pdf",
+      "name_ar": "صور → PDF",
+      "name_en": "Images to PDF",
+      "desc_ar": "تجميع عدة صور في ملف PDF بترتيب وأحجام صفحة مختارة",
+      "lab": "pdf",
+      "kind": "convert",
+      "engine": "lib",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "صور",
+        "pdf",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "images",
+        "pdf",
+        "convert"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "pdf-009",
+      "slug": "pdf-extract-text",
+      "name_ar": "استخراج نص PDF",
+      "name_en": "Extract PDF Text",
+      "desc_ar": "استخراج النص من صفحات PDF المحددة",
+      "lab": "pdf",
+      "kind": "analyze",
+      "engine": "lib",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "pdf",
+        "نص",
+        "استخراج"
+      ],
+      "keywords_en": [
+        "pdf",
+        "text",
+        "extract"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "pdf-010",
+      "slug": "pdf-page-numbers",
+      "name_ar": "إضافة أرقام صفحات",
+      "name_en": "Add PDF Page Numbers",
+      "desc_ar": "إضافة أرقام صفحات بموضع وصيغة وبداية قابلة للضبط",
+      "lab": "pdf",
+      "kind": "edit",
+      "engine": "lib",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "pdf",
+        "أرقام",
+        "صفحات"
+      ],
+      "keywords_en": [
+        "pdf",
+        "page",
+        "numbers",
+        "number"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "pdf-011",
+      "slug": "pdf-watermark",
+      "name_ar": "علامة مائية PDF",
+      "name_en": "PDF Watermark",
+      "desc_ar": "إضافة علامة مائية نصية إلى PDF بموضع وشفافية",
+      "lab": "pdf",
+      "kind": "edit",
+      "engine": "lib",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "pdf",
+        "علامة مائية"
+      ],
+      "keywords_en": [
+        "pdf",
+        "watermark"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "pdf-012",
+      "slug": "pdf-info",
+      "name_ar": "معلومات PDF",
+      "name_en": "PDF Info",
+      "desc_ar": "عرض عدد صفحات وحجم وإصدار وبيانات وصفية لملف PDF",
+      "lab": "pdf",
+      "kind": "analyze",
+      "engine": "lib",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "pdf",
+        "معلومات"
+      ],
+      "keywords_en": [
+        "pdf",
+        "info",
+        "metadata"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-001",
+      "slug": "color-converter",
+      "name_ar": "محوّل صيغ الألوان",
+      "name_en": "Color Converter",
+      "desc_ar": "تحويل الألوان بين HEX و RGB و HSL و CMYK تقريبي مع عيّنة للنسخ",
+      "lab": "design",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "ألوان",
+        "تحويل",
+        "hex"
+      ],
+      "keywords_en": [
+        "color",
+        "convert",
+        "hex",
+        "rgb",
+        "hsl"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-002",
+      "slug": "palette-generator",
+      "name_ar": "مولّد لوحات الألوان",
+      "name_en": "Palette Generator",
+      "desc_ar": "توليد لوحة 5 ألوان من لون أساس حسب قاعدة تناسق",
+      "lab": "design",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "ألوان",
+        "لوحة",
+        "تناسق"
+      ],
+      "keywords_en": [
+        "palette",
+        "colors",
+        "generator",
+        "scheme"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-003",
+      "slug": "contrast-checker",
+      "name_ar": "فاحص التباين WCAG",
+      "name_en": "WCAG Contrast Checker",
+      "desc_ar": "حساب نسبة تباين لونين والتحقق من معايير AA و AAA",
+      "lab": "design",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "تباين",
+        "wcag",
+        "ألوان",
+        "وصولية"
+      ],
+      "keywords_en": [
+        "contrast",
+        "wcag",
+        "accessibility",
+        "a11y"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-004",
+      "slug": "gradient-generator",
+      "name_ar": "مولّد التدرجات",
+      "name_en": "Gradient Generator",
+      "desc_ar": "توليد تدرج لوني CSS باتجاه أو زاوية مع معاينة حيّة",
+      "lab": "design",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "تدرج",
+        "css",
+        "ألوان"
+      ],
+      "keywords_en": [
+        "gradient",
+        "css",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-005",
+      "slug": "box-shadow-generator",
+      "name_ar": "مولّد Box-Shadow",
+      "name_en": "Box Shadow Generator",
+      "desc_ar": "توليد ظل CSS بسلايدرات ومعاينة على عنصر حي",
+      "lab": "design",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "ظل",
+        "css",
+        "box shadow"
+      ],
+      "keywords_en": [
+        "box",
+        "shadow",
+        "css",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-006",
+      "slug": "border-radius-generator",
+      "name_ar": "مولّد Border-Radius",
+      "name_en": "Border Radius Generator",
+      "desc_ar": "توليد قيم حواف دائرية لـ CSS مع معاينة",
+      "lab": "design",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "حواف",
+        "css",
+        "radius"
+      ],
+      "keywords_en": [
+        "border",
+        "radius",
+        "css",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-007",
+      "slug": "flexbox-playground",
+      "name_ar": "ساحة Flexbox",
+      "name_en": "Flexbox Playground",
+      "desc_ar": "تجربة خصائص Flex وإنتاج CSS الناتج بمعاينة حيّة",
+      "lab": "design",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "flexbox",
+        "css",
+        "تجربة"
+      ],
+      "keywords_en": [
+        "flexbox",
+        "css",
+        "playground"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-008",
+      "slug": "grid-generator",
+      "name_ar": "مولّد Grid",
+      "name_en": "Grid Generator",
+      "desc_ar": "توليد شبكة CSS Grid بأعمدة وصفوف وفراغات",
+      "lab": "design",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "grid",
+        "css",
+        "شبكة"
+      ],
+      "keywords_en": [
+        "grid",
+        "css",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-009",
+      "slug": "aspect-ratio",
+      "name_ar": "حاسبة النسب",
+      "name_en": "Aspect Ratio Calculator",
+      "desc_ar": "حساب الأبعاد الناقضة لنسبة محددة ومقاسات شائعة",
+      "lab": "design",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "نسبة",
+        "أبعاد"
+      ],
+      "keywords_en": [
+        "aspect",
+        "ratio",
+        "calculator",
+        "dimensions"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-010",
+      "slug": "css-unit-converter",
+      "name_ar": "محوّل وحدات CSS",
+      "name_en": "CSS Unit Converter",
+      "desc_ar": "تحويل قيم px و rem و em و % بحجم جذر قابل للضبط",
+      "lab": "design",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "وحدات",
+        "css",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "css",
+        "units",
+        "convert",
+        "px",
+        "rem"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-011",
+      "slug": "svg-blob",
+      "name_ar": "مولّد أشكال Blob",
+      "name_en": "SVG Blob Generator",
+      "desc_ar": "توليد شكل SVG عضوي من بذرة عشوائية مع تنزيل",
+      "lab": "design",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "blob",
+        "svg",
+        "شكل"
+      ],
+      "keywords_en": [
+        "blob",
+        "svg",
+        "generator",
+        "shape"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-012",
+      "slug": "clip-path-generator",
+      "name_ar": "مولّد Clip-Path",
+      "name_en": "Clip Path Generator",
+      "desc_ar": "توليد قيم clip-path CSS لأشكال مع معاينة على صورة",
+      "lab": "design",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "clip path",
+        "css",
+        "شكل"
+      ],
+      "keywords_en": [
+        "clip",
+        "path",
+        "css",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-013",
+      "slug": "css-triangle",
+      "name_ar": "مولّد مثلث CSS",
+      "name_en": "CSS Triangle Generator",
+      "desc_ar": "توليد مثلث بـ CSS باتجاه وحجم ولون قابلين للضبط",
+      "lab": "design",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "مثلث",
+        "css"
+      ],
+      "keywords_en": [
+        "triangle",
+        "css",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-014",
+      "slug": "button-generator",
+      "name_ar": "مولّد أزرار CSS",
+      "name_en": "CSS Button Generator",
+      "desc_ar": "تصميم زر CSS بألوان وحشوات وحدود وحالات hover",
+      "lab": "design",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "زر",
+        "css",
+        "أزرار"
+      ],
+      "keywords_en": [
+        "button",
+        "css",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-015",
+      "slug": "glass-generator",
+      "name_ar": "مولّد Glassmorphism",
+      "name_en": "Glassmorphism Generator",
+      "desc_ar": "توليد تأثير زجاجي CSS بضبابية وحدود وخلفية",
+      "lab": "design",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "زجاجي",
+        "css",
+        "glassmorphism"
+      ],
+      "keywords_en": [
+        "glassmorphism",
+        "glass",
+        "css",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-016",
+      "slug": "neumorphism-generator",
+      "name_ar": "مولّد Neumorphism",
+      "name_en": "Neumorphism Generator",
+      "desc_ar": "توليد تأثير نتوء ناعم CSS بلون سطح وإضاءة",
+      "lab": "design",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "neumorphism",
+        "css",
+        "نتوء"
+      ],
+      "keywords_en": [
+        "neumorphism",
+        "css",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-017",
+      "slug": "meta-tags-generator",
+      "name_ar": "مولّد وسوم Meta",
+      "name_en": "Meta Tags Generator",
+      "desc_ar": "توليد وسوم HTML و Open Graph و Twitter لصفحات الويب",
+      "lab": "design",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "meta",
+        "وسوم",
+        "seo"
+      ],
+      "keywords_en": [
+        "meta",
+        "tags",
+        "og",
+        "seo",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-018",
+      "slug": "og-preview",
+      "name_ar": "معاين Open Graph",
+      "name_en": "Open Graph Preview",
+      "desc_ar": "معاينة شكل بطاقة المشاركة الاجتماعية بقيم الوسوم",
+      "lab": "design",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "open graph",
+        "معاينة",
+        "بطاقة"
+      ],
+      "keywords_en": [
+        "open",
+        "graph",
+        "og",
+        "preview",
+        "card"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-019",
+      "slug": "favicon-snippet",
+      "name_ar": "وسوم Favicon",
+      "name_en": "Favicon Snippets",
+      "desc_ar": "توليد وسوم HTML جاهزة لملفات favicon لكل المتصفحات",
+      "lab": "design",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "favicon",
+        "وسوم",
+        "html"
+      ],
+      "keywords_en": [
+        "favicon",
+        "snippet",
+        "html",
+        "tags"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "dsg-020",
+      "slug": "css-variables-theme",
+      "name_ar": "مولّد متغيرات الثيم",
+      "name_en": "CSS Variables Theme Generator",
+      "desc_ar": "توليد مجموعة توكنات CSS كاملة للوضعين الفاتح والداكن",
+      "lab": "design",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "ثيم",
+        "متغيرات",
+        "css"
+      ],
+      "keywords_en": [
+        "css",
+        "variables",
+        "theme",
+        "tokens"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-001",
+      "slug": "age-calculator",
+      "name_ar": "حاسبة العمر",
+      "name_en": "Age Calculator",
+      "desc_ar": "حساب العمر بالسنوات والأشهر والأيام وتاريخ اليوم التالي",
+      "lab": "calc",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "عمر",
+        "تاريخ",
+        "حاسبة"
+      ],
+      "keywords_en": [
+        "age",
+        "calculator",
+        "birthday",
+        "date"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-002",
+      "slug": "date-difference",
+      "name_ar": "فرق التواريخ",
+      "name_en": "Date Difference",
+      "desc_ar": "حساب الفرق بين تاريخين بالأيام والأسابيع والأشهر والسنوات",
+      "lab": "calc",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "تاريخ",
+        "فرق",
+        "حاسبة"
+      ],
+      "keywords_en": [
+        "date",
+        "difference",
+        "days",
+        "calculator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-003",
+      "slug": "working-days",
+      "name_ar": "حاسبة أيام العمل",
+      "name_en": "Working Days Calculator",
+      "desc_ar": "حساب أيام العمل بين تاريخين مع أيام الإجازة الأسبوعية والعطل",
+      "lab": "calc",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "أيام عمل",
+        "تاريخ"
+      ],
+      "keywords_en": [
+        "working",
+        "days",
+        "calculator",
+        "business"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-004",
+      "slug": "hijri-gregorian",
+      "name_ar": "التحويل الهجري ⇄ الميلادي",
+      "name_en": "Hijri Gregorian Converter",
+      "desc_ar": "تحويل التواريخ بين الهجري والميلادي مع إشارة إلى طبيعة التقدير",
+      "lab": "calc",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "هجري",
+        "ميلادي",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "hijri",
+        "gregorian",
+        "islamic",
+        "calendar",
+        "convert"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-005",
+      "slug": "bmi-calculator",
+      "name_ar": "حاسبة BMI",
+      "name_en": "BMI Calculator",
+      "desc_ar": "حساب مؤشر كتلة الجسم والتصنيف الصحي عربي",
+      "lab": "calc",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "bmi",
+        "وزن",
+        "صحة"
+      ],
+      "keywords_en": [
+        "bmi",
+        "calculator",
+        "weight",
+        "health"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-006",
+      "slug": "bmr-calculator",
+      "name_ar": "BMR والسعرات اليومية",
+      "name_en": "BMR & TDEE Calculator",
+      "desc_ar": "حساب معدل الأيض الأساسي والسعرات اليومية بمعادلة Mifflin-St Jeor",
+      "lab": "calc",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "سعرات",
+        "bmr",
+        "تغذية"
+      ],
+      "keywords_en": [
+        "bmr",
+        "tdee",
+        "calories",
+        "calculator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-007",
+      "slug": "percentage-calculator",
+      "name_ar": "حاسبة النسبة المئوية",
+      "name_en": "Percentage Calculator",
+      "desc_ar": "ثلاث صيغ للنسب المئوية: جزء من كل ونسبة وزيادة أو نقصان",
+      "lab": "calc",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "نسبة",
+        "مئة",
+        "حاسبة"
+      ],
+      "keywords_en": [
+        "percentage",
+        "calculator",
+        "percent"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-008",
+      "slug": "percentage-change",
+      "name_ar": "نسبة التغير",
+      "name_en": "Percentage Change",
+      "desc_ar": "حساب نسبة الزيادة أو النقصان بين قيمتين",
+      "lab": "calc",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "نسبة",
+        "تغير",
+        "زيادة"
+      ],
+      "keywords_en": [
+        "percentage",
+        "change",
+        "increase",
+        "decrease"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-009",
+      "slug": "discount-calculator",
+      "name_ar": "حاسبة الخصم",
+      "name_en": "Discount Calculator",
+      "desc_ar": "حساب السعر النهائي بعد الخصم أو خصمين والقيمة الموفرة",
+      "lab": "calc",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "خصم",
+        "سعر",
+        "حاسبة"
+      ],
+      "keywords_en": [
+        "discount",
+        "calculator",
+        "price"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-010",
+      "slug": "vat-calculator",
+      "name_ar": "حاسبة الضريبة",
+      "name_en": "VAT Calculator",
+      "desc_ar": "حساب الضريبة المضافة والصافي والإجمالي بالاتجاهين",
+      "lab": "calc",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "ضريبة",
+        "vat",
+        "حاسبة"
+      ],
+      "keywords_en": [
+        "vat",
+        "tax",
+        "calculator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-011",
+      "slug": "loan-calculator",
+      "name_ar": "حاسبة القرض",
+      "name_en": "Loan Calculator",
+      "desc_ar": "حساب القسط الشهري وجدول استهلاك القرض وإجمالي الفوائد",
+      "lab": "calc",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "قرض",
+        "فائدة",
+        "حاسبة"
+      ],
+      "keywords_en": [
+        "loan",
+        "mortgage",
+        "calculator",
+        "interest"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-012",
+      "slug": "compound-interest",
+      "name_ar": "الفائدة المركبة",
+      "name_en": "Compound Interest",
+      "desc_ar": "حساب نمو رأس المال بالفائدة المركبة مع جدول سنوي",
+      "lab": "calc",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "فائدة",
+        "مركبة",
+        "استثمار"
+      ],
+      "keywords_en": [
+        "compound",
+        "interest",
+        "investment",
+        "calculator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-013",
+      "slug": "roi-calculator",
+      "name_ar": "حاسبة العائد",
+      "name_en": "ROI Calculator",
+      "desc_ar": "حساب نسبة العائد على الاستثمار وسنوات الاسترداد",
+      "lab": "calc",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "عائد",
+        "استثمار",
+        "roi"
+      ],
+      "keywords_en": [
+        "roi",
+        "investment",
+        "return",
+        "calculator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-014",
+      "slug": "gpa-calculator",
+      "name_ar": "حاسبة المعدل التراكمي",
+      "name_en": "GPA Calculator",
+      "desc_ar": "حساب المعدل التراكمي حسب الساعات والدرجات بسلالم 4 و 5",
+      "lab": "calc",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "معدل",
+        "gpa",
+        "جامعة"
+      ],
+      "keywords_en": [
+        "gpa",
+        "calculator",
+        "grades",
+        "university"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-015",
+      "slug": "random-number",
+      "name_ar": "مولّد أرقام عشوائية",
+      "name_en": "Random Number Generator",
+      "desc_ar": "توليد أرقام عشوائية آمنة بنطاق وعدد وتفرّد قابلين للضبط",
+      "lab": "calc",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "أرقام",
+        "عشوائي"
+      ],
+      "keywords_en": [
+        "random",
+        "number",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-016",
+      "slug": "statistics",
+      "name_ar": "حاسبة إحصائية",
+      "name_en": "Statistics Calculator",
+      "desc_ar": "حساب المتوسط والوسيط والمنوال والمدى والانحراف المعياري لقائمة أرقام",
+      "lab": "calc",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "إحصاء",
+        "متوسط",
+        "وسيط"
+      ],
+      "keywords_en": [
+        "statistics",
+        "mean",
+        "median",
+        "mode",
+        "standard",
+        "deviation"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-017",
+      "slug": "prime-factors",
+      "name_ar": "أولية وعوامل",
+      "name_en": "Prime Factors",
+      "desc_ar": "التحقق من أولية عدد وتحليل عوامله الأولية",
+      "lab": "calc",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "أولي",
+        "عوامل"
+      ],
+      "keywords_en": [
+        "prime",
+        "factors",
+        "number"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-018",
+      "slug": "gcd-lcm",
+      "name_ar": "ق.م.أ وق.م.م",
+      "name_en": "GCD & LCM",
+      "desc_ar": "حساب القاسم المشترك الأكبر والمضاعف المشترك الأصغر لعدّدين أو أكثر",
+      "lab": "calc",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "قاسم",
+        "مضاعف",
+        "ق م أ"
+      ],
+      "keywords_en": [
+        "gcd",
+        "lcm",
+        "greatest",
+        "common",
+        "multiple"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-019",
+      "slug": "base-converter",
+      "name_ar": "محوّل الأنظمة العددية",
+      "name_en": "Base Converter",
+      "desc_ar": "تحويل الأعداد بين الثنائي والثماني والعشري والست عشري وأي أساس من 2 إلى 36",
+      "lab": "calc",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "أنظمة",
+        "عددية",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "base",
+        "converter",
+        "binary",
+        "hex",
+        "decimal"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-020",
+      "slug": "roman-numerals",
+      "name_ar": "محوّل الأرقام الرومانية",
+      "name_en": "Roman Numerals",
+      "desc_ar": "تحويل الأعداد إلى أرقام رومانية والعكس للمدى 1 إلى 3999",
+      "lab": "calc",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "روماني",
+        "أرقام"
+      ],
+      "keywords_en": [
+        "roman",
+        "numerals",
+        "convert"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-021",
+      "slug": "length-converter",
+      "name_ar": "محوّل الطول",
+      "name_en": "Length Converter",
+      "desc_ar": "تحويل قيم الطول بين المتر والكيلو متر والسنتيمتر والميل والقدم وغيرها",
+      "lab": "calc",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "طول",
+        "وحدات",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "length",
+        "distance",
+        "convert",
+        "units"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-022",
+      "slug": "weight-converter",
+      "name_ar": "محوّل الوزن",
+      "name_en": "Weight Converter",
+      "desc_ar": "تحويل قيم الوزن بين الكيلوجرام والجرام والطن والرطل والأوقية",
+      "lab": "calc",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "وزن",
+        "وحدات",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "weight",
+        "convert",
+        "units",
+        "kg",
+        "pound"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-023",
+      "slug": "temperature-converter",
+      "name_ar": "محوّل الحرارة",
+      "name_en": "Temperature Converter",
+      "desc_ar": "تحويل درجات الحرارة بين مئوي وفهرنهايت وكلفن",
+      "lab": "calc",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "حرارة",
+        "درجة",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "temperature",
+        "celsius",
+        "fahrenheit",
+        "convert"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-024",
+      "slug": "data-converter",
+      "name_ar": "محوّل البيانات",
+      "name_en": "Data Size Converter",
+      "desc_ar": "تحويل أحجام البيانات بين بايت وكيلو وميجا وجيجا وتيرا بنظامي 1000 و 1024",
+      "lab": "calc",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "بيانات",
+        "حجم",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "data",
+        "size",
+        "convert",
+        "bytes",
+        "mb"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-025",
+      "slug": "speed-converter",
+      "name_ar": "محوّل السرعة",
+      "name_en": "Speed Converter",
+      "desc_ar": "تحويل قيم السرعة بين كم/س وم/ث وميل/س والعقدة",
+      "lab": "calc",
+      "kind": "convert",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "سرعة",
+        "وحدات",
+        "تحويل"
+      ],
+      "keywords_en": [
+        "speed",
+        "convert",
+        "units",
+        "kph",
+        "mph"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "clc-026",
+      "slug": "ip-subnet",
+      "name_ar": "حاسبة الشبكات",
+      "name_en": "IP Subnet Calculator",
+      "desc_ar": "حساب عنوان الشبكة والبث ونطاق العناوين وعدد المضيفين لـ IPv4",
+      "lab": "calc",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "ip",
+        "شبكات",
+        "subnet"
+      ],
+      "keywords_en": [
+        "ip",
+        "subnet",
+        "cidr",
+        "network",
+        "ipv4"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "prd-001",
+      "slug": "pomodoro",
+      "name_ar": "مؤقت بومودورو",
+      "name_en": "Pomodoro Timer",
+      "desc_ar": "مؤقت دورات عمل وراحة قابلة للضبط مع عدّاد دورات وتنبيه صوتي محلي",
+      "lab": "productivity",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "بومودورو",
+        "مؤقت",
+        "تركيز"
+      ],
+      "keywords_en": [
+        "pomodoro",
+        "timer",
+        "focus",
+        "productivity"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "prd-002",
+      "slug": "todo-list",
+      "name_ar": "قائمة المهام",
+      "name_en": "Todo List",
+      "desc_ar": "إدارة المهام بإضافة وإتمام وحذف وترتيب مع حفظ محلي تلقائي",
+      "lab": "productivity",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "مهام",
+        "قائمة",
+        "todo"
+      ],
+      "keywords_en": [
+        "todo",
+        "list",
+        "tasks",
+        "productivity"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "prd-003",
+      "slug": "sticky-notes",
+      "name_ar": "ملاحظات لاصقة",
+      "name_en": "Sticky Notes",
+      "desc_ar": "ملاحظات ملونة حرة الحركة على لوحة مع حفظ محلي",
+      "lab": "productivity",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "ملاحظات",
+        "لاصقة"
+      ],
+      "keywords_en": [
+        "notes",
+        "sticky",
+        "memory"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "prd-004",
+      "slug": "quick-notes",
+      "name_ar": "ملاحظات سريعة",
+      "name_en": "Quick Notes",
+      "desc_ar": "كتابة ملاحظة مع حفظ تلقائي كل ثانية ونسخ أو تنزيل txt",
+      "lab": "productivity",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "ملاحظات",
+        "سريعة"
+      ],
+      "keywords_en": [
+        "notes",
+        "quick",
+        "text"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "prd-005",
+      "slug": "checklist-maker",
+      "name_ar": "منشئ قوائم تدقيق",
+      "name_en": "Checklist Maker",
+      "desc_ar": "إنشاء قوائم تدقيق قابلة للتعليم مع نسبة إنجاز وحفظ محلي",
+      "lab": "productivity",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "تدقيق",
+        "قائمة"
+      ],
+      "keywords_en": [
+        "checklist",
+        "tasks",
+        "productivity"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "prd-006",
+      "slug": "habit-tracker",
+      "name_ar": "متتبع العادات",
+      "name_en": "Habit Tracker",
+      "desc_ar": "تتبع العادات اليومية بشبكة 30 يوماً وسلسلة متتالية وحفظ محلي",
+      "lab": "productivity",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "عادات",
+        "تتبع"
+      ],
+      "keywords_en": [
+        "habit",
+        "tracker",
+        "streak"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "prd-007",
+      "slug": "expense-tracker",
+      "name_ar": "متتبع المصاريف",
+      "name_en": "Expense Tracker",
+      "desc_ar": "تسجيل المصاريف بفئات مع ملخص شهري وحفظ محلي",
+      "lab": "productivity",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "مصاريف",
+        "مصروفات",
+        "مال"
+      ],
+      "keywords_en": [
+        "expense",
+        "tracker",
+        "money",
+        "budget"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "prd-008",
+      "slug": "invoice-generator",
+      "name_ar": "مولّد فواتير",
+      "name_en": "Invoice Generator",
+      "desc_ar": "إنشاء فاتورة من بنود وعملة ومعلومات مع معاينة وطباعة",
+      "lab": "productivity",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "فاتورة",
+        "فوترة"
+      ],
+      "keywords_en": [
+        "invoice",
+        "generator",
+        "bill",
+        "print"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "prd-009",
+      "slug": "stopwatch",
+      "name_ar": "ساعة إيقاف",
+      "name_en": "Stopwatch",
+      "desc_ar": "ساعة إيقاف بلفات وت حفظ الجلسة",
+      "lab": "productivity",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "إيقاف",
+        "وقت"
+      ],
+      "keywords_en": [
+        "stopwatch",
+        "timer",
+        "laps"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "prd-010",
+      "slug": "countdown",
+      "name_ar": "عدّاد تنازلي",
+      "name_en": "Countdown Timer",
+      "desc_ar": "مؤقت تنازلي لمدة أو حتى تاريخ مع تنبيه عند الانتهاء",
+      "lab": "productivity",
+      "kind": "calculate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "عدّاد",
+        "تنازلي",
+        "مؤقت"
+      ],
+      "keywords_en": [
+        "countdown",
+        "timer",
+        "remaining"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "prd-011",
+      "slug": "world-clock",
+      "name_ar": "ساعة عالمية",
+      "name_en": "World Clock",
+      "desc_ar": "عرض الأوقات الحية لمدن مختارة حسب مناطق Intl",
+      "lab": "productivity",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "ساعة",
+        "عالم",
+        "وقت"
+      ],
+      "keywords_en": [
+        "world",
+        "clock",
+        "time",
+        "timezone"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "prd-012",
+      "slug": "random-picker",
+      "name_ar": "عجلة القرار",
+      "name_en": "Random Picker Wheel",
+      "desc_ar": "عجلة SVG تدور وتختار من بين خيارات متعددة",
+      "lab": "productivity",
+      "kind": "generate",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "عجلة",
+        "اختيار",
+        "عشوائي"
+      ],
+      "keywords_en": [
+        "wheel",
+        "picker",
+        "random",
+        "spin"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "prd-013",
+      "slug": "signature-pad",
+      "name_ar": "لوحة التوقيع",
+      "name_en": "Signature Pad",
+      "desc_ar": "التوقيع بالإصبع أو الماوس وتنزيل الناتج SVG أو PNG شفاف",
+      "lab": "productivity",
+      "kind": "edit",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": false,
+      "keywords_ar": [
+        "توقيع",
+        "رسم"
+      ],
+      "keywords_en": [
+        "signature",
+        "pad",
+        "draw",
+        "png"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "prd-014",
+      "slug": "barcode-generator",
+      "name_ar": "مولّد باركود",
+      "name_en": "Barcode Generator",
+      "desc_ar": "توليد باركود CODE128 لنص أو رقم مع تنزيل SVG أو PNG",
+      "lab": "productivity",
+      "kind": "generate",
+      "engine": "lib",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "باركود",
+        "code128"
+      ],
+      "keywords_en": [
+        "barcode",
+        "code128",
+        "generator"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    },
+    {
+      "id": "prd-015",
+      "slug": "reading-time",
+      "name_ar": "مقدّر زمن القراءة",
+      "name_en": "Reading Time Estimator",
+      "desc_ar": "تقدير زمن قراءة نص بالعربية والإنجليزية بسرعات قابلة للضبط",
+      "lab": "productivity",
+      "kind": "analyze",
+      "engine": "js",
+      "privacy": "local",
+      "share_state": true,
+      "keywords_ar": [
+        "قراءة",
+        "زمن",
+        "نص"
+      ],
+      "keywords_en": [
+        "reading",
+        "time",
+        "estimate",
+        "words"
+      ],
+      "status": "todo",
+      "fav_enabled": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "image_max_bytes": 20971520,
+  "pdf_max_bytes": 52428800,
+  "pdf_batch_max_bytes": 157286400,
+  "pdf_merge_max_files": 20,
+  "text_max_bytes": 5242880,
+  "state_max_bytes": 2048,
+  "memory_warning_ratio": 0.7
+}

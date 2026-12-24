@@ -1,0 +1,61 @@
+:root {
+  --color-bg: #F7F8FA;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #F0F2F5;
+  --color-border: #E3E6EA;
+  --color-text: #15181D;
+  --color-text-2: #5A6270;
+  --color-primary: #0E7C66;
+  --color-primary-strong: #0A5C4C;
+  --color-primary-soft: #E2F2EE;
+  --color-accent: #D97706;
+  --color-danger: #C0392B;
+  --color-success: #1E8E5A;
+  --color-info: #2563EB;
+
+  --font-sans: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-base: 14px;
+  --fs-md: 16px;
+  --fs-lg: 18px;
+  --fs-xl: 22px;
+  --fs-2xl: 28px;
+  --fs-3xl: 36px;
+  --fs-display: 48px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --radius-card: 10px;
+  --radius-control: 8px;
+  --shadow-soft: 0 1px 2px rgba(21, 24, 29, .06), 0 4px 16px rgba(21, 24, 29, .06);
+
+  --header-height: 64px;
+}
+
+[data-theme="dark"] {
+  --color-bg: #12151A;
+  --color-surface: #1B1F26;
+  --color-surface-2: #232833;
+  --color-border: #2C333F;
+  --color-text: #E7EAEE;
+  --color-text-2: #9AA4B2;
+  --color-primary: #2BB59A;
+  --color-primary-strong: #3CCBB0;
+  --color-primary-soft: #173A32;
+  --color-accent: #F0A43C;
+  --color-danger: #E05B4C;
+  --color-success: #3FA97C;
+  --color-info: #6C9BFF;
+
+  --shadow-soft: 0 1px 2px rgba(0, 0, 0, .3), 0 4px 16px rgba(0, 0, 0, .35);
+}
