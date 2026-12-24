@@ -1,0 +1,7 @@
+{
+  "slug": "css-triangle",
+  "tests": [
+    { "name": "مثلث لأعلى", "params": { "direction": "up", "size": 50, "color": "#FF0000" }, "expect": { "css": "width: 0; height: 0; border-left: 50px solid transparent; border-right: 50px solid transparent; border-bottom: 50px solid #FF0000;" } },
+    { "name": "اتجاه غير مدعوم", "params": { "direction": "diagonal" }, "expect": { "error": true } }
+  ]
+}

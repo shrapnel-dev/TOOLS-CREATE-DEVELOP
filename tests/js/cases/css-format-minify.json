@@ -1,0 +1,45 @@
+{
+  "slug": "css-format-minify",
+  "tests": [
+    {
+      "name": "تصغير",
+      "params": {
+        "text": "body { color: red; }",
+        "mode": "minify"
+      },
+      "expect": {
+        "text": "body{color:red}"
+      }
+    },
+    {
+      "name": "إزالة تعليقات",
+      "params": {
+        "text": "a{/* x */color:red}",
+        "mode": "minify"
+      },
+      "expect": {
+        "text": "a{color:red}"
+      }
+    },
+    {
+      "name": "تنسيق",
+      "params": {
+        "text": "a{color:red;b{color:blue;}}",
+        "mode": "format"
+      },
+      "expect": {
+        "text": "a {\n  color: red;\n  b {\n    color: blue;\n  }\n}"
+      }
+    },
+    {
+      "name": "فارغ",
+      "params": {
+        "text": "",
+        "mode": "minify"
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

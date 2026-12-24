@@ -1,0 +1,8 @@
+{
+  "slug": "palette-generator",
+  "tests": [
+    { "name": "لوحة مكمّلة", "params": { "text": "#FF0000", "rule": "complementary" }, "expect": { "count": 5 } },
+    { "name": "ثلاثية", "params": { "text": "#0E7C66", "rule": "triadic" }, "expect": { "count": 5 } },
+    { "name": "لون غير صالح", "params": { "text": "red" }, "expect": { "error": true } }
+  ]
+}

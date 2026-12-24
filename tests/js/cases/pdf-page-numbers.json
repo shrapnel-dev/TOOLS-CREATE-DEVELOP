@@ -1,0 +1,1 @@
+{"slug":"pdf-page-numbers","tests":[{"name":"ترقيم","params":{"pageCount":3,"start":1,"position":"bottom-center"},"expect":{"pages":3,"start":1}},{"name":"بداية سالبة","params":{"start":-1},"expect":{"error":true}}]}

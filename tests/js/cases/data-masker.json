@@ -1,0 +1,9 @@
+{
+  "slug": "data-masker",
+  "tests": [
+    { "name": "إخفاء إيميل", "params": { "text": "contact me at john.doe@example.com" }, "expect": { "text": "contact me at j***@example.com", "masked": 1 } },
+    { "name": "إخفاء بطاقة", "params": { "text": "card 4111 1111 1111 1111" }, "expect": { "text": "card ****-****-****-1111", "masked": 1 } },
+    { "name": "إخفاء كلمة سر", "params": { "text": "password: secret123" }, "expect": { "text": "password: ***", "masked": 1 } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

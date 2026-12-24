@@ -1,0 +1,1 @@
+{"slug":"pdf-split","tests":[{"name":"تقسيم","params":{"pageCount":5,"ranges":"1-2,3-5"},"expect":{"files":2,"pages":[2,3]}},{"name":"نطاق واحد","params":{"pageCount":5,"ranges":"1-2"},"expect":{"error":true}}]}

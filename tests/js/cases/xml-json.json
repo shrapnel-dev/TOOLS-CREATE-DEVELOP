@@ -1,0 +1,9 @@
+{
+  "slug": "xml-json",
+  "tests": [
+    { "name": "XML إلى JSON", "params": { "text": "<root id=\"1\"><a>text</a><b/></root>", "direction": "xml-to-json" }, "expect": { "text": "{\n  \"tag\": \"root\",\n  \"attributes\": {\n    \"id\": \"1\"\n  },\n  \"children\": [\n    {\n      \"tag\": \"a\",\n      \"attributes\": {},\n      \"children\": [],\n      \"text\": \"text\"\n    },\n    {\n      \"tag\": \"b\",\n      \"attributes\": {},\n      \"children\": [],\n      \"text\": \"\"\n    }\n  ],\n  \"text\": \"\"\n}" } },
+    { "name": "JSON إلى XML", "params": { "text": "{\"tag\":\"root\",\"attributes\":{},\"children\":[{\"tag\":\"a\",\"attributes\":{},\"children\":[],\"text\":\"x\"}],\"text\":\"\"}", "direction": "json-to-xml" }, "expect": { "text": "<root><a>x</a></root>" } },
+    { "name": "XML مكسور", "params": { "text": "<root><a></root>", "direction": "xml-to-json" }, "expect": { "error": true } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

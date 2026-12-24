@@ -1,0 +1,1 @@
+{"slug":"image-blur","tests":[{"name":"تمويه صفر","params":{"pixels":{"width":1,"height":1,"data":[1,2,3,255]},"radius":0},"expect":{"pixels":{"width":1,"height":1,"data":[1,2,3,255]}}},{"name":"شعاع سالب","params":{"pixels":{"width":1,"height":1,"data":[1,2,3,255]},"radius":-2},"expect":{"error":true}}]}

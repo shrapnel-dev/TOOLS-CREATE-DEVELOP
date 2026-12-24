@@ -1,0 +1,50 @@
+{
+  "slug": "hash-generator",
+  "tests": [
+    {
+      "name": "MD5 معروف",
+      "params": {
+        "text": "abc"
+      },
+      "expect": {
+        "md5": "900150983cd24fb0d6963f7d28e17f72"
+      }
+    },
+    {
+      "name": "MD5 نص فارغ الجزئي",
+      "params": {
+        "text": "a"
+      },
+      "expect": {
+        "md5": "0cc175b9c0f1b6a831c399e269772661"
+      }
+    },
+    {
+      "name": "SHA-256 معروف",
+      "params": {
+        "text": "abc"
+      },
+      "expect": {
+        "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+      }
+    },
+    {
+      "name": "SHA-1 معروف",
+      "params": {
+        "text": "abc"
+      },
+      "expect": {
+        "sha1": "a9993e364706816aba3e25717850c26c9cd0d89d"
+      }
+    },
+    {
+      "name": "عربي",
+      "params": {
+        "text": "مرحبا"
+      },
+      "expect": {
+        "md5": "9530db02d3c8217be00c1aa98ec51861"
+      }
+    }
+  ]
+}

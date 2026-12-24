@@ -1,0 +1,7 @@
+{
+  "slug": "border-radius-generator",
+  "tests": [
+    { "name": "حواف", "params": { "tl": 4, "tr": 8, "br": 12, "bl": 16 }, "expect": { "css": "border-radius: 4px 8px 12px 16px;" } },
+    { "name": "قيمة غير صالحة", "params": { "tl": -5 }, "expect": { "error": true } }
+  ]
+}

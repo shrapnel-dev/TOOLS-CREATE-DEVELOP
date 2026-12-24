@@ -1,0 +1,9 @@
+{
+  "slug": "hash-identifier",
+  "tests": [
+    { "name": "MD5", "params": { "text": "900150983cd24fb0d6963f7d28e17f72" }, "expect": { "guesses": ["MD5"] } },
+    { "name": "SHA-256", "params": { "text": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad" }, "expect": { "guesses": ["SHA-256"] } },
+    { "name": "bcrypt", "params": { "text": "$2y$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZHdL7l1BO" }, "expect": { "guesses": ["bcrypt"] } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

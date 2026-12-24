@@ -1,0 +1,8 @@
+{
+  "slug": "hmac-generator",
+  "tests": [
+    { "name": "HMAC-SHA256 معروف", "params": { "text": "The quick brown fox jumps over the lazy dog", "key": "key", "algorithm": "SHA-256" }, "expect": { "signature": "f7bc83f430538424b13298e6aa6fb143ef4d59a14946175997479dbc2d1a3cd8" } },
+    { "name": "مفتاح ناقص", "params": { "text": "abc", "key": "" }, "expect": { "error": true } },
+    { "name": "نص فارغ", "params": { "text": "", "key": "k" }, "expect": { "error": true } }
+  ]
+}

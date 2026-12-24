@@ -1,0 +1,10 @@
+{
+  "slug": "json-yaml",
+  "tests": [
+    { "name": "JSON إلى YAML", "params": { "text": "{\"a\":1,\"b\":\"x\",\"c\":[true,null]}", "direction": "json-to-yaml" }, "expect": { "text": "a: 1\nb: x\nc:\n  - true\n  - null" } },
+    { "name": "YAML إلى JSON", "params": { "text": "a: 1\nb: x", "direction": "yaml-to-json" }, "expect": { "text": "{\n  \"a\": 1,\n  \"b\": \"x\"\n}" } },
+    { "name": "YAML متداخل", "params": { "text": "a:\n  b: 2", "direction": "yaml-to-json" }, "expect": { "text": "{\n  \"a\": {\n    \"b\": 2\n  }\n}" } },
+    { "name": "ميزة غير مدعومة", "params": { "text": "a: &x 1", "direction": "yaml-to-json" }, "expect": { "error": true } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

@@ -1,0 +1,1 @@
+{"slug":"barcode-generator","tests":[{"name":"CODE128","params":{"text":"123456","height":80},"expect":{"valid":true}},{"name":"نص فارغ","params":{"text":""},"expect":{"error":true}}]}

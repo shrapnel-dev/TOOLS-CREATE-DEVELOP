@@ -1,0 +1,1 @@
+{"slug":"pdf-delete","tests":[{"name":"حذف صفحة","params":{"pageCount":5,"pages":"2"},"expect":{"pages":4}},{"name":"حذف كل الصفحات","params":{"pageCount":2,"pages":"1-2"},"expect":{"error":true}}]}

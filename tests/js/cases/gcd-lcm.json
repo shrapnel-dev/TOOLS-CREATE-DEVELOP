@@ -1,0 +1,8 @@
+{
+  "slug": "gcd-lcm",
+  "tests": [
+    { "name": "رقمان", "params": { "text": "12 18" }, "expect": { "gcd": 6, "lcm": 36 } },
+    { "name": "ثلاثة أعداد", "params": { "text": "4,6,10" }, "expect": { "gcd": 2, "lcm": 60 } },
+    { "name": "قيمة سالبة", "params": { "text": "-4 6" }, "expect": { "error": true } }
+  ]
+}

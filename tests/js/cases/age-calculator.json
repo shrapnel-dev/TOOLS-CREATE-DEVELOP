@@ -1,0 +1,8 @@
+{
+  "slug": "age-calculator",
+  "tests": [
+    { "name": "تاريخ غير صالح", "params": { "birth": "not-a-date" }, "expect": { "error": true } },
+    { "name": "تاريخ المستقبل", "params": { "birth": "2999-01-01" }, "expect": { "error": true } },
+    { "name": "مدخل فارغ", "params": { "birth": "" }, "expect": { "error": true } }
+  ]
+}

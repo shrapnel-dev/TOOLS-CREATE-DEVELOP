@@ -1,0 +1,1 @@
+{"slug":"world-clock","tests":[{"name":"UTC","params":{"timeZone":"UTC","now":"2024-01-01T00:00:00Z"},"expect":{"timeZone":"UTC"}},{"name":"منطقة غير صالحة","params":{"timeZone":"Not/AZone"},"expect":{"error":true}}]}

@@ -1,0 +1,7 @@
+{
+  "slug": "weight-converter",
+  "tests": [
+    { "name": "كجم إلى رطل", "params": { "value": 1, "from": "kg", "to": "pound" }, "expect": { "result": 2.204623 } },
+    { "name": "جرام إلى كجم", "params": { "value": 1500, "from": "g", "to": "kg" }, "expect": { "result": 1.5 } }
+  ]
+}

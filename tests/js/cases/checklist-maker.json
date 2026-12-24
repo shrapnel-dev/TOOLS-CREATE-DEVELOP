@@ -1,0 +1,1 @@
+{"slug":"checklist-maker","tests":[{"name":"إضافة بند","params":{"action":"add","text":"تحقق من الروابط","items":[]},"expect":{"count":1,"completed":0}},{"name":"فارغ","params":{"action":"add","text":"","items":[]},"expect":{"error":true}}]}

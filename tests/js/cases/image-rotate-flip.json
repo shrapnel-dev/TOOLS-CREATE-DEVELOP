@@ -1,0 +1,1 @@
+{"slug":"image-rotate-flip","tests":[{"name":"تدوير 90","params":{"degrees":90,"sourceWidth":100,"sourceHeight":50},"expect":{"width":50,"height":100}},{"name":"زاوية غير مدعومة","params":{"degrees":45},"expect":{"error":true}}]}

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // فحص آلي لاتساق سجل الأدوات: العدد الكلي، عدد كل مختبر، تفرد الـ slug والـ id، وصحة الحقول.
 // التشغيل: node tools/check-registry.mjs
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
@@ -69,6 +69,31 @@ for (const t of tools) {
   if (!Array.isArray(t.keywords_en) || t.keywords_en.length === 0) errors.push(`${t.id}: keywords_en فارغة`);
   if (t.privacy === 'server' && t.engine !== 'php') {
     errors.push(`${t.id}: الأداة خادمية (privacy=server) لكن محركها ليس php`);
+  }
+}
+
+for (const tool of tools) {
+  if (!existsSync(join(root, 'specs', tool.slug + '.md'))) {
+    errors.push(`${tool.id}: مواصفة specs/${tool.slug}.md ناقصة`);
+  }
+  if (tool.status !== 'done') continue;
+  if (tool.slug !== 'bcrypt-hash') {
+    if (!existsSync(join(root, 'public', 'assets', 'js', 'tools', tool.slug + '.js'))) {
+      errors.push(`${tool.id}: ملف الأداة public/assets/js/tools/${tool.slug}.js ناقص`);
+    }
+    const casesPath = join(root, 'tests', 'js', 'cases', tool.slug + '.json');
+    if (!existsSync(casesPath)) {
+      errors.push(`${tool.id}: حالات tests/js/cases/${tool.slug}.json ناقصة`);
+    } else {
+      try {
+        const suite = JSON.parse(readFileSync(casesPath, 'utf8'));
+        if (suite.slug !== tool.slug || !Array.isArray(suite.tests) || suite.tests.length === 0) {
+          errors.push(`${tool.id}: ملف حالات التكامل غير صالح`);
+        }
+      } catch (error) {
+        errors.push(`${tool.id}: JSON لحالات التكامل غير صالح: ${error.message}`);
+      }
+    }
   }
 }
 

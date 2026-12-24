@@ -1,0 +1,34 @@
+{
+  "slug": "clip-path-generator",
+  "tests": [
+    {
+      "name": "دائرة",
+      "params": {
+        "shape": "circle",
+        "value": 50
+      },
+      "expect": {
+        "css": "clip-path: circle(50% at 50% 50%);"
+      }
+    },
+    {
+      "name": "مضلع",
+      "params": {
+        "shape": "polygon",
+        "value": 50
+      },
+      "expect": {
+        "valid": true
+      }
+    },
+    {
+      "name": "قيمة غير صالحة",
+      "params": {
+        "value": 0
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

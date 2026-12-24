@@ -1,0 +1,1 @@
+{"slug":"exif-viewer","tests":[{"name":"JPEG بلا بيانات EXIF","params":{"bytes":[255,216,255,217]},"expect":{"count":0}},{"name":"نوع غير JPEG","params":{"bytes":[1,2,3]},"expect":{"error":true}}]}

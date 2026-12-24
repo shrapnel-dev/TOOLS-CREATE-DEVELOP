@@ -1,0 +1,9 @@
+{
+  "slug": "roman-numerals",
+  "tests": [
+    { "name": "إلى روماني", "params": { "text": "1994", "direction": "to-roman" }, "expect": { "text": "MCMXCIV" } },
+    { "name": "من روماني", "params": { "text": "MCMXCIV", "direction": "to-number" }, "expect": { "value": 1994 } },
+    { "name": "خارج المدى", "params": { "text": "4000", "direction": "to-roman" }, "expect": { "error": true } },
+    { "name": "روماني غير صالح", "params": { "text": "ABC", "direction": "to-number" }, "expect": { "error": true } }
+  ]
+}

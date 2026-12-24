@@ -1,0 +1,7 @@
+{
+  "slug": "favicon-snippet",
+  "tests": [
+    { "name": "وسوم", "params": { "text": "favicon.ico, icon-192.png" }, "expect": { "count": 2 } },
+    { "name": "مدخل فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

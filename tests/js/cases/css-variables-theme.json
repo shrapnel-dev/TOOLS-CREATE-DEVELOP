@@ -1,0 +1,25 @@
+{
+  "slug": "css-variables-theme",
+  "tests": [
+    {
+      "name": "ثيم",
+      "params": {
+        "primary": "#0E7C66",
+        "accent": "#D97706",
+        "bg": "#F7F8FA"
+      },
+      "expect": {
+        "valid": true
+      }
+    },
+    {
+      "name": "لون غير صالح",
+      "params": {
+        "primary": "red"
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

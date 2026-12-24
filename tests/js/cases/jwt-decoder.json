@@ -1,0 +1,9 @@
+{
+  "slug": "jwt-decoder",
+  "tests": [
+    { "name": "فك توكن", "params": { "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjMiLCJuYW1lIjoiSm9obiJ9.signature" }, "expect": { "expired": null } },
+    { "name": "أقسام ناقصة", "params": { "token": "abc.def" }, "expect": { "error": true } },
+    { "name": "فارغ", "params": { "token": "" }, "expect": { "error": true } },
+    { "name": "توكن غير صالح", "params": { "token": "a.b.c" }, "expect": { "error": true } }
+  ]
+}

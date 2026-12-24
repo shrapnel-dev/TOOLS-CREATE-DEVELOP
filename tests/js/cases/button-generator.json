@@ -1,0 +1,7 @@
+{
+  "slug": "button-generator",
+  "tests": [
+    { "name": "زر افتراضي", "params": { "bg": "#0E7C66", "color": "#FFFFFF", "radius": 8, "paddingX": 20, "paddingY": 10 }, "expect": { "css": ".btn-custom {\n  background: #0E7C66;\n  color: #FFFFFF;\n  border: none;\n  border-radius: 8px;\n  padding: 10px 20px;\n  cursor: pointer;\n}" } },
+    { "name": "لون غير صالح", "params": { "bg": "red" }, "expect": { "error": true } }
+  ]
+}

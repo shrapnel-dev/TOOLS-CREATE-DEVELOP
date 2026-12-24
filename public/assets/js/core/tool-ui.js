@@ -1,4 +1,5 @@
 import { el, input, select, checkbox, textArea, outputPanel, copyButton, downloadText, formatMs } from './ui.js';
+import { restoreFormState } from './share.js';
 
 function buildField(config) {
   switch (config.type) {
@@ -104,6 +105,7 @@ export function buildTool(root, ctx, config) {
   });
 
   root.append(fieldsWrap, errorBox, actions, timeBox, output.element);
+  restoreFormState(root, controls).then((restored) => { if (restored) runButton.click(); });
 }
 
 /**

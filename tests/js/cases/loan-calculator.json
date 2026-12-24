@@ -1,0 +1,8 @@
+{
+  "slug": "loan-calculator",
+  "tests": [
+    { "name": "قرض بفائدة", "params": { "principal": 10000, "annualRate": 12, "months": 12 }, "expect": { "payment": 888.49 } },
+    { "name": "قرض بلا فائدة", "params": { "principal": 1200, "annualRate": 0, "months": 12 }, "expect": { "payment": 100, "totalInterest": 0 } },
+    { "name": "مدخلات غير صالحة", "params": { "principal": -5, "annualRate": 12, "months": 12 }, "expect": { "error": true } }
+  ]
+}

@@ -1,0 +1,1 @@
+{"slug":"sticky-notes","tests":[{"name":"إضافة ملاحظة","params":{"action":"add","notes":[],"note":{"text":"تذكير","color":"#FFF3CD"}},"expect":{"count":1}},{"name":"فارغ","params":{"action":"add","notes":[],"note":{"text":""}},"expect":{"error":true}}]}

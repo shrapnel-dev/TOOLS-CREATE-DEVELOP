@@ -1,0 +1,9 @@
+{
+  "slug": "hash-compare",
+  "tests": [
+    { "name": "متطابقان", "params": { "a": "abc", "b": "abc" }, "expect": { "equal": true } },
+    { "name": "غير متطابقين", "params": { "a": "abc", "b": "abd" }, "expect": { "equal": false } },
+    { "name": "أطوال مختلفة", "params": { "a": "a", "b": "abcd" }, "expect": { "equal": false } },
+    { "name": "مدخل ناقص", "params": { "a": "x" }, "expect": { "error": true } }
+  ]
+}

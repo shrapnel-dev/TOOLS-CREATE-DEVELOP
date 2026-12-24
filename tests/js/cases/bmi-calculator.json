@@ -1,0 +1,8 @@
+{
+  "slug": "bmi-calculator",
+  "tests": [
+    { "name": "وزن طبيعي", "params": { "heightCm": 170, "weightKg": 65 }, "expect": { "bmi": 22.5, "category": "وزن طبيعي" } },
+    { "name": "نقص وزن", "params": { "heightCm": 170, "weightKg": 45 }, "expect": { "category": "نقص في الوزن" } },
+    { "name": "طول غير صالح", "params": { "heightCm": -5, "weightKg": 65 }, "expect": { "error": true } }
+  ]
+}

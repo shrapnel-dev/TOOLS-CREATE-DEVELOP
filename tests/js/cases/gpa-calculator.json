@@ -1,0 +1,9 @@
+{
+  "slug": "gpa-calculator",
+  "tests": [
+    { "name": "معدل بسيط", "params": { "text": "math,3,4\nenglish,3,2", "scale": 4 }, "expect": { "gpa": 3, "totalCredits": 6 } },
+    { "name": "سلم 5", "params": { "text": "math,3,5", "scale": 5 }, "expect": { "gpa": 5 } },
+    { "name": "سطر غير صالح", "params": { "text": "badline" }, "expect": { "error": true } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

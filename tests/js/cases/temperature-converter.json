@@ -1,0 +1,9 @@
+{
+  "slug": "temperature-converter",
+  "tests": [
+    { "name": "مئوي إلى فهرنهايت", "params": { "value": 100, "from": "c", "to": "f" }, "expect": { "result": 212 } },
+    { "name": "فهرنهايت إلى مئوي", "params": { "value": 32, "from": "f", "to": "c" }, "expect": { "result": 0 } },
+    { "name": "كلفن", "params": { "value": 0, "from": "c", "to": "k" }, "expect": { "result": 273.15 } },
+    { "name": "أقل من الصفر المطلق", "params": { "value": -300, "from": "c", "to": "f" }, "expect": { "error": true } }
+  ]
+}

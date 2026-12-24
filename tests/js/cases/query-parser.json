@@ -1,0 +1,8 @@
+{
+  "slug": "query-parser",
+  "tests": [
+    { "name": "تحليل رابط", "params": { "text": "https://x.com/p?a=1&b=hello+world" }, "expect": { "params": { "a": "1", "b": "hello world" }, "rebuilt": "?a=1&b=hello%20world" } },
+    { "name": "Query String فقط", "params": { "text": "?x=%D9%85" }, "expect": { "params": { "x": "م" } } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

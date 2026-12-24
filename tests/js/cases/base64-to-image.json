@@ -1,0 +1,1 @@
+{"slug":"base64-to-image","tests":[{"name":"استعادة صورة","params":{"text":"data:image/png;base64,aGk="},"expect":{"mime":"image/png","bytes":2}},{"name":"بيانات غير صالحة","params":{"text":"hello"}, "expect":{"error":true}}]}

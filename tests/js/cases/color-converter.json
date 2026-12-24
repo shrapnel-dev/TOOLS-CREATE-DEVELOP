@@ -1,0 +1,9 @@
+{
+  "slug": "color-converter",
+  "tests": [
+    { "name": "HEX إلى كل الصيغ", "params": { "text": "#FF0000" }, "expect": { "hex": "#FF0000", "rgb": { "r": 255, "g": 0, "b": 0 } } },
+    { "name": "RGB إلى HEX", "params": { "text": "rgb(14, 124, 102)" }, "expect": { "hex": "#0E7C66" } },
+    { "name": "لون غير صالح", "params": { "text": "not-a-color" }, "expect": { "error": true } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

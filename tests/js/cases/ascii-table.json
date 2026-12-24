@@ -1,0 +1,8 @@
+{
+  "slug": "ascii-table",
+  "tests": [
+    { "name": "نطاق صغير", "params": { "text": "", "start": 65, "end": 67 }, "expect": { "count": 3 } },
+    { "name": "بحث", "params": { "text": "A", "start": 65, "end": 90 }, "expect": { "count": 1 } },
+    { "name": "نطاق غير صالح", "params": { "text": "", "start": 200, "end": 100 }, "expect": { "error": true } }
+  ]
+}

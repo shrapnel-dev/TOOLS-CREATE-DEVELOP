@@ -1,0 +1,7 @@
+{
+  "slug": "html-formatter",
+  "tests": [
+    { "name": "تنسيق", "params": { "text": "<div><p>hi</p><img src=\"x\"></div>", "indent": 2 }, "expect": { "text": "<div>\n  <p>\n    hi\n  </p>\n  <img src=\"x\">\n</div>" } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

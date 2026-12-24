@@ -1,0 +1,1 @@
+{"slug":"qr-reader","tests":[{"name":"بيانات غير صالحة","params":{"pixels":{"width":0,"height":0,"data":[]}},"expect":{"error":true}}]}

@@ -1,0 +1,1 @@
+{"slug":"image-to-base64","tests":[{"name":"تحويل بايتات","params":{"bytes":[104,105],"type":"image/png"},"expect":{"dataUri":"data:image/png;base64,aGk=","size":2}},{"name":"نوع غير صالح","params":{"type":""},"expect":{"error":true}}]}

@@ -1,0 +1,8 @@
+{
+  "slug": "totp-generator",
+  "tests": [
+    { "name": "متجه RFC 6238", "params": { "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ", "time": 59, "digits": 6 }, "expect": { "code": "287082" } },
+    { "name": "مفتاح فارغ", "params": { "secret": "" }, "expect": { "error": true } },
+    { "name": "Base32 غير صالح", "params": { "secret": "!!!" }, "expect": { "error": true } }
+  ]
+}

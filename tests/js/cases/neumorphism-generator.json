@@ -1,0 +1,25 @@
+{
+  "slug": "neumorphism-generator",
+  "tests": [
+    {
+      "name": "Neumorphism",
+      "params": {
+        "surface": "#E0E5EC",
+        "distance": 8,
+        "blur": 16
+      },
+      "expect": {
+        "css": ".neumorph {\n  background: #E0E5EC;\n  box-shadow: -8px -8px 16px #F9FAFB, 8px 8px 16px #B9C5D4;\n  border-radius: 16px;\n}"
+      }
+    },
+    {
+      "name": "لون غير صالح",
+      "params": {
+        "surface": "red"
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

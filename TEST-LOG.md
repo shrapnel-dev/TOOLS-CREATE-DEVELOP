@@ -1,139 +1,110 @@
 # TEST-LOG — سجل التشغيل الفعلي للاختبارات
 
-كل إدخال يمثّل أمراً نفّذ فعلاً ومخرجاتِه. بتاريخ 2026-12-24.
+آخر تشغيل مسجل: 2026-12-24 UTC. كل نتيجة أدناه مقابلة بأمر ومخرجات فعليين.
 
 ## البيئة
 
-- PHP 8.4.23 CLI (بناء ثابت static-php-cli) لأنه لا توجد صلاحيات نظام لتثبيت PHP في بيئة التنفيذ.
-- Node.js v22.24.0.
+- Node.js v22.24.0
+- PHP 8.4.23 CLI عبر `/workspace/.tools/php`
+- خادم PHP المحلي و`curl` لاختبارات HTTP
 
-## 1) فحص سجل الأدوات — 2026-12-24
-
-الأمر:
-
-```bash
-node tools/check-registry.mjs
-```
-
-المخرجات:
-
-```text
-نجح الفحص: 170 أداة، 8 مختبرات، 0 مكتملة (done).
- - develop: 30/30
- - text: 25/25
- - security: 20/20
- - images: 22/22
- - pdf: 12/12
- - design: 20/20
- - calc: 26/26
- - productivity: 15/15
-```
-
-النتيجة: نجاح.
-
-## 2) فحص النحو PHP — 2026-12-24
-
-الأمر:
-
-```bash
-php -l public/index.php   # + كل ملفات src/Core، src/Controllers، src/Views
-```
-
-المخرجات: `No syntax errors detected` لكل الملفات.
-
-النتيجة: نجاح. (اكتشاف وإصلاح خلل وقت التشغيل في `View::render` أثناء فحص الدخان موثّق أدناه.)
-
-## 3) فحص الدخان — 2026-12-24
-
-الأمر:
-
-```bash
-PHP_BIN=/path/to/php bash tools/smoke-test.sh
-```
-
-المخرجات (التشغيل النهائي الناجح):
-
-```text
-PASS: GET / (200)
-PASS: home contains brand
-PASS: home contains 8 labs grid
-PASS: exactly 8 lab cards
-PASS: GET /no-such-page (404)
-PASS: GET /tools/json-formatter (phase 0: no page yet) (404)
-PASS: GET /assets/css/tokens.css (200)
-PASS: GET /assets/css/base.css (200)
-PASS: GET /assets/css/components.css (200)
-PASS: GET /assets/css/pages.css (200)
-PASS: GET /assets/css/fonts.css (200)
-PASS: GET /assets/js/core/theme.js (200)
-PASS: GET /assets/js/core/theme-init.js (200)
-PASS: GET /assets/js/core/store.js (200)
-PASS: GET /assets/icons/sprite.svg (200)
-PASS: GET /assets/img/logo-full.svg (200)
-PASS: GET /assets/img/logo-simple.svg (200)
-PASS: GET /assets/img/favicon.svg (200)
-PASS: GET /assets/fonts/Cairo-arabic.woff2 (200)
-PASS: nosniff header
-PASS: X-Frame-Options header
-PASS: CSP header
-PASS: Permissions-Policy header
-PASS: Referrer-Policy header
-ALL SMOKE TESTS PASSED
-```
-
-النتيجة: نجاح 25/25 فحصاً.
-
-### أعطال اكتُشفت وأُصلحت أثناء هذا السجل
-
-1. خلل في `View::render`: كان `extract` يتجاوز المتغير `$view` فيستبدله باسم القالب؛ ظهر fatal error في الصفحة الرئيسية. أُصلح بإعادة تسمية(parameter) الدالة. إعادة التشغيل: كل الفحوص نجحت.
-2. تعارض متغيّر بيئة `PORT` في بيئة التنفيذ مع منفذ الخادم؛ سُمّي متغيّر المنفذ في السكربت `SMOKE_PORT`.
-
-## اختبارات لم تُشغَّل بعد (لأمانة السجل)
-
-- لا اختبارات وحدة JS أو PHP بعد (المرحلة 1+).
-- لا اختبارات متصفح E2E ولا فحص بصري/قارئ شاشة.
-- لا قياسات أداء بعد (المرحلة 9).
-
-## 4) فحص مسارات المرحلة 1 — 2026-12-24
-
-الأمر: تشغيل `php -S` ثم طلب كل مسار بـ curl.
-
-المخرجات:
-
-```text
-200 /   200 /labs   500→200 /lab/develop (بعد إصلاح viewsPath)   404 /lab/nope
-200 /tools   200 /tools?page=2   200 /search   200 /search?q=json
-200 /about   200 /privacy   200 /settings   200 /favorites   200 /history
-200 /registry.json   404 /tools/json-formatter (قبل اكتمال الأداة)
-```
-
-النتيجة: نجاح بعد إصلاحين: (1) `View::render` كان يمرّر `viewsPath` للقالب الرئيسي فقط؛ (2) خلل `extract` السابق في `$view`.
-
-## 5) اختبارات تكامل الأدوات — 2026-12-24
-
-الأمر:
+## 1) تكامل أدوات JavaScript
 
 ```bash
 node tests/js/runner.mjs
 ```
 
-المخرجات النهائية:
-
 ```text
-النتائج: 97 ناجح، 0 فاشل.
+النتائج: 523 ناجح، 0 فاشل.
 ```
 
-تغطي 20 أداة و97 حالة (سليم/فارغ/غير صالح/حواف/عربي). خلال الكتابة صُححت توقعات اختبارية خاطئة (عدّ كلمات/حروف، Base64 عربي) بعد التحقق من القيمة الفعلية بالحساب — ولم تُعدّل الأكواد لتمرير اختبار خاطئ.
+النتيجة: نجاح. تشمل الدوال النقية ومعالجات pdf-lib وQR وCODE128 وحالات الإدخال المتعددة.
 
-## 6) فحص صفحات الأدوات — 2026-12-24
+## 2) وحدة JavaScript
 
-```text
-200 /tools/json-formatter   200 /tools/word-counter   200 /tools/base64
-404 /tools/json-minify (لم تكتمل بعد — سلوك مقصود)
-الرئيسية تعرض: 20 من 170 أداة جاهزة
+```bash
+node --test tests/js/unit/sanitizer.test.mjs tests/js/unit/aes.test.mjs
+node --test tests/js/unit/share.test.mjs
 ```
 
-## اختبارات غير مشغّلة (لأمانة السجل)
+```text
+sanitizer + AES: # tests 10 / # pass 10 / # fail 0
+share: # tests 3 / # pass 3 / # fail 0
+```
 
-- تفاعل المتصفح: البحث الفوري، المفضلة، السجل، الإعدادات، الثيم — مبرمجة لكن غير مُختبرة بمتصفح.
-- اختبارات E2E ووصولية وأداء — المرحلة 9.
+تغطي XSS وAES-GCM ومشاركة الحالة العربية والمضغوطة وحد 2KB.
+
+## 3) وحدة PHP
+
+```bash
+/workspace/.tools/php tests/php/run.php
+```
+
+```text
+PASS: bcrypt hash format
+PASS: bcrypt verify correct
+PASS: bcrypt verify wrong rejected
+PASS: rate limit allows 30 requests
+PASS: rate limit blocks 31st
+Results: 5 passed, 0 failed.
+```
+
+## 4) فحص السجل
+
+```bash
+node tools/check-registry.mjs
+```
+
+```text
+نجح الفحص: 170 أداة، 8 مختبرات، 168 مكتملة (done).
+```
+
+التوزيع المسجل: develop 30، text 25، security 20، images 22، pdf 12، design 20، calc 26، productivity 15. الأدوات غير المكتملة: `pdf-to-images` و`pdf-extract-text`.
+
+## 5) فحص الدخان HTTP والترويسات
+
+```bash
+PHP_BIN=/workspace/.tools/php SMOKE_PORT=8096 bash tools/smoke-test.sh
+```
+
+```text
+ALL SMOKE TESTS PASSED
+```
+
+يشمل `/` و404 و`/tools/json-formatter` و404 للأداة المحجوبة والأصول وملفات vendor والترويسات الأمنية.
+
+## 6) فحص صفحات الأدوات عبر HTTP
+
+تم تشغيل `php -S` ثم طلب كل slug بحالة `done`:
+
+```text
+tool_pages=168 failures=0
+blocked pdf-to-images 404
+blocked pdf-extract-text 404
+sitemap=200
+```
+
+## 7) sitemap
+
+```bash
+curl -s http://127.0.0.1:8100/sitemap.xml
+```
+
+الناتج: XML صالح مبدوء بسطر جديد ويحتوي **182 `<url>`**: 6 صفحات عامة + 8 مختبرات + 168 أداة `done`.
+
+## 8) bcrypt HTTP (سابق، معاد التحقق من وحدة PHP أعلاه)
+
+- CSRF token length: 64
+- POST بلا CSRF: 403
+- إنشاء هاش `$2y$10$...`: نجاح
+- التحقق بكلمة صحيحة: `{"valid":true}`
+- التحقق بكلمة خاطئة: `{"valid":false}`
+- GET `/api/bcrypt`: 405
+- تحديد المعدل: 429 بعد تجاوز الحد
+
+## اختبارات لم تُشغَّل بعد — لا نتائج مدعاة
+
+- E2E للمتصفح والتفاعلات والبحث الفوري والمفضلة والثيم.
+- فحص حقيقي RTL/LTR وجوال 360px وقارئ شاشة.
+- قياسات LCP وأحجام الصفحات وزمن أدوات ثقيلة.
+- تشغيل نسخة نظيفة offline بعد إزالة الشبكة.

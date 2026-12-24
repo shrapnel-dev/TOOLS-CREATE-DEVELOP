@@ -1,0 +1,9 @@
+{
+  "slug": "email-validator",
+  "tests": [
+    { "name": "بريد صالح", "params": { "text": "user@example.com" }, "expect": { "valid": true, "disposable": false } },
+    { "name": "صيغة غير صالحة", "params": { "text": "not-an-email" }, "expect": { "valid": false } },
+    { "name": "نطاق مؤقت", "params": { "text": "user@mailinator.com" }, "expect": { "valid": true, "disposable": true } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

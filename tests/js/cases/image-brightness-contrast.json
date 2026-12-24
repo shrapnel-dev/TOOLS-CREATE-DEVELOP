@@ -1,0 +1,1 @@
+{"slug":"image-brightness-contrast","tests":[{"name":"بدون تغيير","params":{"pixels":{"width":1,"height":1,"data":[100,120,140,255]},"brightness":0,"contrast":0},"expect":{"pixels":{"width":1,"height":1,"data":[100,120,140,255]}}},{"name":"قيمة خارج المدى","params":{"pixels":{"width":1,"height":1,"data":[0,0,0,255]},"brightness":200},"expect":{"error":true}}]}

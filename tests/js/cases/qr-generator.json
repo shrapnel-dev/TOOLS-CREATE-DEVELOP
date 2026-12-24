@@ -1,0 +1,25 @@
+{
+  "slug": "qr-generator",
+  "tests": [
+    {
+      "name": "توليد QR",
+      "params": {
+        "text": "https://example.com",
+        "errorCorrection": "M",
+        "margin": 4
+      },
+      "expect": {
+        "modules": 25
+      }
+    },
+    {
+      "name": "نص فارغ",
+      "params": {
+        "text": ""
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

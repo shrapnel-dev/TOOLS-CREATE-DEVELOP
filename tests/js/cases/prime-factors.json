@@ -1,0 +1,9 @@
+{
+  "slug": "prime-factors",
+  "tests": [
+    { "name": "عدد أولي", "params": { "text": "17" }, "expect": { "isPrime": true, "factors": [17] } },
+    { "name": "تحليل", "params": { "text": "360" }, "expect": { "isPrime": false, "factors": [2, 2, 2, 3, 3, 5] } },
+    { "name": "قيمة غير صحيحة", "params": { "text": "1.5" }, "expect": { "error": true } },
+    { "name": "رقم أقل من 2", "params": { "text": "1" }, "expect": { "error": true } }
+  ]
+}

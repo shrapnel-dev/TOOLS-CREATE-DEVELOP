@@ -1,0 +1,1 @@
+{"slug":"countdown","tests":[{"name":"عد تنازلي","params":{"seconds":65},"expect":{"remaining":65,"formatted":"00:01:05","finished":false}},{"name":"انتهى","params":{"seconds":0},"expect":{"finished":true}}]}

@@ -1,0 +1,1 @@
+{"slug":"watermark-adder","tests":[{"name":"موضع سفلي","params":{"text":"SHATHAYA","position":"bottom-right","opacity":0.5,"sourceWidth":100,"sourceHeight":100},"expect":{"x":90,"y":90,"opacity":0.5}},{"name":"نص فارغ","params":{"text":""},"expect":{"error":true}}]}

@@ -1,0 +1,7 @@
+{
+  "slug": "flexbox-playground",
+  "tests": [
+    { "name": "Flex افتراضي", "params": { "direction": "row", "justify": "center", "gap": 8 }, "expect": { "css": "display: flex;\nflex-direction: row;\nflex-wrap: nowrap;\njustify-content: center;\nalign-items: stretch;\ngap: 8px;" } },
+    { "name": "قيمة غير مدعومة", "params": { "direction": "diagonal" }, "expect": { "error": true } }
+  ]
+}

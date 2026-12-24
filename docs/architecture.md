@@ -1,26 +1,35 @@
-# docs/architecture.md
+# المعمارية
 
-## المعمارية الحالية (المرحلة 0)
+## المبدأ
 
-المبدأ: **سجل الأدوات + قالب واحد + نواة مشتركة**. لا صفحة أداة تُبنى يدوياً بقالب خاص.
+**سجل الأدوات + قالب واحد + نواة مشتركة**: الأداة سجل في `data/tools.json`، ومواصفة في `specs/`، ومنطق اختياري في `public/assets/js/tools/{slug}.js`، وحالات في `tests/js/cases/{slug}.json`.
 
-### تدفق طلب صفحة
+## طلب صفحة أداة
 
-1. `public/index.php` هو Front controller الوحيد؛ يهيّئ النواة ويرسل ترويسات الأمان.
-2. `Router` يطابق المسار مع المسارات المسجّلة (`/` حالياً، `/404`).
-3. `PageController` يجهّز البيانات من `ToolRegistry` (يقرأ `data/tools.json`).
-4. `View` يستخرج القالب من `src/Views` داخل `layouts/app.php` مع الترويسة والتذييل.
+1. `public/index.php` يستقبل الطلب ويرسل ترويسات الأمان عبر `Security`.
+2. `Router` يطابق `/tools/{slug}` وغيره من المسارات.
+3. `PageController` يقرأ `ToolRegistry` ويتحقق من حالة الأداة؛ الأدوات غير `done` تعيد 404.
+4. `View` يرسم `src/Views/pages/tool.php` داخل `layouts/app.php` مع الترويسة والتذييل والبيانات المُهربّة.
+5. `pages/tool.js` يستورد `core/tool.js` الذي يحمّل وحدة الأداة ويطبّق `mount(root, ctx)`.
 
-### وحدات النواة
+## نواة JavaScript
 
-| الوحدة | المسؤولية |
+| الملف | المسؤولية |
 |---|---|
-| `src/Core/Router.php` | مطابقة المسارات بما فيها `{param}` |
-| `src/Core/View.php` | rendering مع escaping عبر `e()` |
-| `src/Core/ToolRegistry.php` | قراءة السجل والعدّادات (done / مسجّلة) |
-| `src/Core/Security.php` | CSP والترويسات الأمنية وعدم التخزين |
-| `src/Core/Lang.php` | نصوص `src/lang/ar.json` مع استبدال `{params}` |
+| `core/registry.js` | تحميل السجل والبحث والتطبيع العربي |
+| `core/store.js` | localStorage آمن مع معالجة امتلاء التخزين |
+| `core/tool-ui.js` و`core/file-ui.js` | حقول موحدة وتنفيذ ونسخ وتنزيل وزمن فعلي |
+| `core/vendor.js` | تحميل محلي كسول للمكتبات المبيّضة |
+| `core/image.js` و`core/pdf.js` و`core/qr.js` | دوال الصور وPDF وQR المشتركة |
+| `core/sanitizer.js` | تنقية HTML/Markdown ومنع XSS |
+| `core/share.js` | ترميز/فك حالة المشاركة بحد 2KB |
 
-### واجهة الأدوات (مخطط المرحلة 2)
+`ctx` يوفّر الإعدادات والتخزين والتوست والنسخ والتنزيل وتسجيل الاستخدام واسم ملف بتاريخ. الأداة لا تلمس DOM خارج `root`.
 
-ستُسجَّل أدوات JS عبر `registerTool({ slug, mount(root, ctx) })` حيث يوفّر `ctx` الإعدادات والتخزين المحلي والتوست ومنتقي الملفات والنسخ والتنزيل. هذه الواجهة **غير منفذة بعد** وتوثيقها الكامل في `docs/adding-a-tool.md` عند المرحلة 2.
+## الخادم والبيانات
+
+PHP للتوجيه والصفحات والسجل و`sitemap.xml` ونقطة bcrypt فقط. لا قاعدة بيانات في الإصدار الأول. `data/datasets/` و`public/assets/js/data/` بيانات محلية مولدة، و`data/limits.json` يضم الحدود المركزية.
+
+## الاختبار
+
+`tests/js/runner.mjs` يشغّل حالات التكامل، و`tests/js/unit/` اختبارات Node، و`tests/php/run.php` نواة PHP/bcrypt. فحوص المتصفح والإضاءة والأداء ما زالت مطلوبة قبل DoD كما هو موثق في STATUS.

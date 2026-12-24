@@ -1,0 +1,8 @@
+{
+  "slug": "length-converter",
+  "tests": [
+    { "name": "كم إلى متر", "params": { "value": 1, "from": "km", "to": "m" }, "expect": { "result": 1000 } },
+    { "name": "ميل إلى قدم", "params": { "value": 1, "from": "mile", "to": "foot" }, "expect": { "result": 5280 } },
+    { "name": "وحدة غير معروفة", "params": { "value": 1, "from": "x", "to": "m" }, "expect": { "error": true } }
+  ]
+}

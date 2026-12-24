@@ -1,0 +1,10 @@
+{
+  "slug": "markdown-preview",
+  "tests": [
+    { "name": "عنوان وعريض", "params": { "text": "# Title\n**bold**" }, "expect": { "text": "<h1>Title</h1>\n<p><strong>bold</strong></p>" } },
+    { "name": "قائمة", "params": { "text": "- a\n- b" }, "expect": { "text": "<ul>\n<li>a</li>\n<li>b</li>\n</ul>" } },
+    { "name": "HTML خام مُهروب", "params": { "text": "<img src=x onerror=alert(1)>" }, "expect": { "text": "<p>&lt;img src=x onerror=alert(1)&gt;</p>" } },
+    { "name": "رابط", "params": { "text": "[x](https://example.com)" }, "expect": { "text": "<p><a href=\"https://example.com\" rel=\"noopener noreferrer\">x</a></p>" } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "habit-tracker",
+  "tests": [
+    {
+      "name": "إضافة عادة",
+      "params": {
+        "action": "add",
+        "habits": [],
+        "habit": {
+          "name": "قراءة"
+        },
+        "date": "2024-01-01"
+      },
+      "expect": {
+        "count": 1
+      }
+    },
+    {
+      "name": "تأشير يوم",
+      "params": {
+        "action": "toggle",
+        "habits": [
+          {
+            "id": "h1",
+            "name": "قراءة",
+            "days": []
+          }
+        ],
+        "habit": {
+          "id": "h1"
+        },
+        "date": "2024-01-01"
+      },
+      "expect": {
+        "count": 1
+      }
+    }
+  ]
+}

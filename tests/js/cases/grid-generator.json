@@ -1,0 +1,7 @@
+{
+  "slug": "grid-generator",
+  "tests": [
+    { "name": "Grid", "params": { "columns": 4, "rows": 2, "gap": 8 }, "expect": { "css": "display: grid;\ngrid-template-columns: repeat(4, 1fr);\ngrid-template-rows: repeat(2, auto);\ngap: 8px;" } },
+    { "name": "أعمدة غير صالحة", "params": { "columns": 0 }, "expect": { "error": true } }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "slug": "gradient-generator",
+  "tests": [
+    { "name": "تدرج", "params": { "a": "#FF0000", "b": "#0000FF", "angle": 45 }, "expect": { "css": "linear-gradient(45deg, #FF0000, #0000FF)" } },
+    { "name": "زاوية غير صالحة", "params": { "a": "#FF0000", "b": "#0000FF", "angle": 400 }, "expect": { "error": true } }
+  ]
+}

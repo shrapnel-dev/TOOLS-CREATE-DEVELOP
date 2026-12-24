@@ -1,0 +1,1 @@
+{"slug":"invoice-generator","tests":[{"name":"فاتورة","params":{"items":"منتج|2|10","currency":"SAR","tax":15,"discount":0},"expect":{"subtotal":20,"tax":3,"total":23}},{"name":"بند غير صالح","params":{"items":"x|0|2"},"expect":{"error":true}}]}

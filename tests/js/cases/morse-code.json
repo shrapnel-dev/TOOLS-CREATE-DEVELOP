@@ -1,0 +1,10 @@
+{
+  "slug": "morse-code",
+  "tests": [
+    { "name": "SOS", "params": { "text": "SOS", "mode": "encode" }, "expect": { "text": "... --- ..." } },
+    { "name": "حرف عربي مكافئ", "params": { "text": "ب", "mode": "encode" }, "expect": { "text": "-..." } },
+    { "name": "فك مورس", "params": { "text": "... --- ...", "mode": "decode" }, "expect": { "text": "SOS" } },
+    { "name": "مسافات الكلمات", "params": { "text": "A B", "mode": "encode" }, "expect": { "text": ".- / -..." } },
+    { "name": "فارغ", "params": { "text": "", "mode": "encode" }, "expect": { "error": true } }
+  ]
+}

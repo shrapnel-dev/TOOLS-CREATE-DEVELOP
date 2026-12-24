@@ -1,0 +1,7 @@
+{
+  "slug": "data-converter",
+  "tests": [
+    { "name": "ميجا إلى جيجا", "params": { "value": 1024, "from": "MB", "to": "GB", "base": 1024 }, "expect": { "result": 1 } },
+    { "name": "كيلو إلى بايت", "params": { "value": 2, "from": "KB", "to": "B", "base": 1000 }, "expect": { "result": 2000 } }
+  ]
+}

@@ -1,0 +1,1 @@
+{"slug":"image-compressor","tests":[{"name":"تقرير ضغط","params":{"originalSize":1000,"compressedSize":250},"expect":{"saved":75}},{"name":"حجم غير صالح","params":{"originalSize":100,"compressedSize":200},"expect":{"error":true}}]}

@@ -1,0 +1,9 @@
+{
+  "slug": "http-status",
+  "tests": [
+    { "name": "بحث بكود", "params": { "text": "404" }, "expect": { "count": 1 } },
+    { "name": "بحث بكلمة", "params": { "text": "redirect" }, "expect": { "count": 2 } },
+    { "name": "كل الأكواد", "params": { "text": "" }, "expect": { "count": 18 } },
+    { "name": "لا نتائج", "params": { "text": "zzzz" }, "expect": { "count": 0 } }
+  ]
+}

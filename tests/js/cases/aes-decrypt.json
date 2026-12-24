@@ -1,0 +1,7 @@
+{
+  "slug": "aes-decrypt",
+  "tests": [
+    { "name": "نص فارغ", "params": { "text": "", "password": "secret123" }, "expect": { "error": true } },
+    { "name": "بيانات تالفة", "params": { "text": "AAAA", "password": "secret123" }, "expect": { "error": true } }
+  ]
+}

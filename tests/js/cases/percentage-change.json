@@ -1,0 +1,8 @@
+{
+  "slug": "percentage-change",
+  "tests": [
+    { "name": "زيادة", "params": { "oldValue": 100, "newValue": 125 }, "expect": { "change": 25, "direction": "زيادة" } },
+    { "name": "نقصان", "params": { "oldValue": 200, "newValue": 150 }, "expect": { "change": -25, "direction": "نقصان" } },
+    { "name": "قيمة قديمة صفر", "params": { "oldValue": 0, "newValue": 5 }, "expect": { "error": true } }
+  ]
+}

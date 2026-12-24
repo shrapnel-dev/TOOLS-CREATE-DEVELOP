@@ -1,0 +1,1 @@
+{"slug":"pdf-reorder","tests":[{"name":"إعادة ترتيب","params":{"pageCount":3,"order":"2,1,3"},"expect":{"pages":3,"order":[2,1,3]}},{"name":"ترتيب ناقص","params":{"pageCount":3,"order":"2,1"},"expect":{"error":true}}]}

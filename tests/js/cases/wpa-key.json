@@ -1,0 +1,7 @@
+{
+  "slug": "wpa-key",
+  "tests": [
+    { "name": "مفتاح 16", "params": { "length": 16 }, "expect": { "valid": true } },
+    { "name": "طول غير صالح", "params": { "length": 7 }, "expect": { "error": true } }
+  ]
+}

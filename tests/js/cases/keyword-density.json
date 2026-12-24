@@ -1,0 +1,54 @@
+{
+  "slug": "keyword-density",
+  "tests": [
+    {
+      "name": "إزالة كلمات وقف",
+      "params": {
+        "text": "the cat and the dog"
+      },
+      "expect": {
+        "entries": [
+          {
+            "word": "cat",
+            "count": 1,
+            "density": 50
+          },
+          {
+            "word": "dog",
+            "count": 1,
+            "density": 50
+          }
+        ]
+      }
+    },
+    {
+      "name": "تكرار كلمة",
+      "params": {
+        "text": "猫.cat cat"
+      },
+      "expect": {
+        "entries": [
+          {
+            "word": "cat",
+            "count": 2,
+            "density": 66.7
+          },
+          {
+            "word": "猫",
+            "count": 1,
+            "density": 33.3
+          }
+        ]
+      }
+    },
+    {
+      "name": "فارغ",
+      "params": {
+        "text": ""
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

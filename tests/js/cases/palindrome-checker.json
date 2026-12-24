@@ -1,0 +1,9 @@
+{
+  "slug": "palindrome-checker",
+  "tests": [
+    { "name": "لاتيني متناظر", "params": { "text": "Madam, I'm Adam" }, "expect": { "isPalindrome": true } },
+    { "name": "ليس متناظر", "params": { "text": "hello" }, "expect": { "isPalindrome": false } },
+    { "name": "عربي مع تشكيل", "params": { "text": "مَدم" }, "expect": { "isPalindrome": true } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

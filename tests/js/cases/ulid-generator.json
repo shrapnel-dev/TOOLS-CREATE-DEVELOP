@@ -1,0 +1,9 @@
+{
+  "slug": "ulid-generator",
+  "tests": [
+    { "name": "طول ULID", "params": { "count": 1 }, "expect": { "count": 1 } },
+    { "name": "بنية ULID", "params": { "count": 1 }, "expect": { "valid": true } },
+    { "name": "عدد 3", "params": { "count": 3 }, "expect": { "count": 3 } },
+    { "name": "عدد غير صالح", "params": { "count": 1001 }, "expect": { "error": true } }
+  ]
+}

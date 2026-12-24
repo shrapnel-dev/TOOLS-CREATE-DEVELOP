@@ -1,0 +1,23 @@
+{
+  "slug": "svg-blob",
+  "tests": [
+    {
+      "name": "توليد SVG",
+      "params": {
+        "seed": 42
+      },
+      "expect": {
+        "valid": true
+      }
+    },
+    {
+      "name": "بذرة غير رقمية",
+      "params": {
+        "seed": "abc"
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "pin-generator",
+  "tests": [
+    { "name": "PIN 6 أرقام", "params": { "length": 6 }, "expect": { "valid": true, "count": 1 } },
+    { "name": "PIN 4", "params": { "length": 4, "count": 3 }, "expect": { "valid": true, "count": 3 } },
+    { "name": "طول غير صالح", "params": { "length": 3 }, "expect": { "error": true } }
+  ]
+}

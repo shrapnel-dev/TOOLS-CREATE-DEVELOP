@@ -1,0 +1,44 @@
+{
+  "slug": "random-words",
+  "tests": [
+    {
+      "name": "٥ كلمات عربية",
+      "params": {
+        "count": 5,
+        "lang": "ar"
+      },
+      "expect": {
+        "count": 5
+      }
+    },
+    {
+      "name": "عدد كلمات",
+      "params": {
+        "count": 3,
+        "lang": "en"
+      },
+      "expect": {
+        "count": 3
+      }
+    },
+    {
+      "name": "تفرد",
+      "params": {
+        "count": 10,
+        "lang": "ar"
+      },
+      "expect": {
+        "unique": 10
+      }
+    },
+    {
+      "name": "عدد غير صالح",
+      "params": {
+        "count": 0
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

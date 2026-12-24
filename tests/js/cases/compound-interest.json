@@ -1,0 +1,8 @@
+{
+  "slug": "compound-interest",
+  "tests": [
+    { "name": "فائدة مركبة سنوية", "params": { "principal": 1000, "rate": 10, "years": 2, "compounds": 1 }, "expect": { "futureValue": 1210 } },
+    { "name": "تكرار ربع سنوي", "params": { "principal": 1000, "rate": 10, "years": 1, "compounds": 4 }, "expect": { "futureValue": 1103.81 } },
+    { "name": "مدخلات غير صالحة", "params": { "principal": 0, "rate": 10, "years": 2 }, "expect": { "error": true } }
+  ]
+}

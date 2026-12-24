@@ -1,0 +1,45 @@
+{
+  "slug": "bmr-calculator",
+  "tests": [
+    {
+      "name": "BMR ذكر",
+      "params": {
+        "gender": "male",
+        "age": 30,
+        "heightCm": 175,
+        "weightKg": 70,
+        "activity": "sedentary"
+      },
+      "expect": {
+        "bmr": 1649,
+        "tdee": 1979
+      }
+    },
+    {
+      "name": "BMR أنثى",
+      "params": {
+        "gender": "female",
+        "age": 30,
+        "heightCm": 165,
+        "weightKg": 60,
+        "activity": "moderate"
+      },
+      "expect": {
+        "bmr": 1320,
+        "tdee": 2046
+      }
+    },
+    {
+      "name": "قيمة غير صالحة",
+      "params": {
+        "gender": "male",
+        "age": -5,
+        "heightCm": 175,
+        "weightKg": 70
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

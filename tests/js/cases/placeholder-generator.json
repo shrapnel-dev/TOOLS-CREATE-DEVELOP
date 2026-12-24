@@ -1,0 +1,1 @@
+{"slug":"placeholder-generator","tests":[{"name":"SVG بديل","params":{"width":300,"height":200,"text":"مرحبا"},"expect":{"width":300,"height":200,"mime":"image/svg+xml"}},{"name":"لون غير صالح","params":{"bg":"red"},"expect":{"error":true}}]}

@@ -1,0 +1,1 @@
+{"slug":"image-info","tests":[{"name":"معلومات صورة","params":{"name":"a.png","size":1000,"type":"image/png","width":100,"height":50},"expect":{"width":100,"height":50,"ratio":2}},{"name":"أبعاد غير صالحة","params":{"width":0},"expect":{"error":true}}]}

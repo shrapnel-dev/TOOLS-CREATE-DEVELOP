@@ -1,0 +1,10 @@
+{
+  "slug": "url-encode",
+  "tests": [
+    { "name": "ترميز", "params": { "text": "a b&c=d", "mode": "encode" }, "expect": { "text": "a%20b%26c%3Dd" } },
+    { "name": "فك ترميز", "params": { "text": "a%20b%26c%3Dd", "mode": "decode" }, "expect": { "text": "a b&c=d" } },
+    { "name": "عربي", "params": { "text": "مرحبا", "mode": "encode" }, "expect": { "text": "%D9%85%D8%B1%D8%AD%D8%A8%D8%A7" } },
+    { "name": "فك غير صالح", "params": { "text": "%ZZ", "mode": "decode" }, "expect": { "error": true } },
+    { "name": "فارغ", "params": { "text": "", "mode": "encode" }, "expect": { "error": true } }
+  ]
+}

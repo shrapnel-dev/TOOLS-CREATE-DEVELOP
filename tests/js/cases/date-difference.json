@@ -1,0 +1,9 @@
+{
+  "slug": "date-difference",
+  "tests": [
+    { "name": "فرق أيام", "params": { "a": "2024-01-01", "b": "2024-01-11" }, "expect": { "days": 10, "weeks": 1 } },
+    { "name": "فرق شهور", "params": { "a": "2024-01-01", "b": "2024-03-01" }, "expect": { "months": 2, "years": 0 } },
+    { "name": "تاريخ غير صالح", "params": { "a": "x", "b": "2024-01-01" }, "expect": { "error": true } },
+    { "name": "مدخل ناقص", "params": { "a": "2024-01-01" }, "expect": { "error": true } }
+  ]
+}

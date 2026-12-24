@@ -1,0 +1,9 @@
+{
+  "slug": "uuid-generator",
+  "tests": [
+    { "name": "توليد واحد", "params": { "count": 1 }, "expect": { "count": 1 } },
+    { "name": "صيغة UUID v4", "params": { "count": 1 }, "expect": { "valid": true } },
+    { "name": "عدد 5", "params": { "count": 5 }, "expect": { "count": 5 } },
+    { "name": "عدد غير صالح", "params": { "count": 0 }, "expect": { "error": true } }
+  ]
+}

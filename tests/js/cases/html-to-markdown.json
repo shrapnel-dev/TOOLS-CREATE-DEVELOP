@@ -1,0 +1,9 @@
+{
+  "slug": "html-to-markdown",
+  "tests": [
+    { "name": "عنوان وعريض", "params": { "text": "<h1>Title</h1><p><strong>bold</strong></p>" }, "expect": { "text": "# Title\n\n**bold**" } },
+    { "name": "رابط", "params": { "text": "<a href=\"https://x.com\">x</a>" }, "expect": { "text": "[x](https://x.com)" } },
+    { "name": "قائمة", "params": { "text": "<ul><li>a</li><li>b</li></ul>" }, "expect": { "text": "- a\n- b" } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

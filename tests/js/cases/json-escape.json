@@ -1,0 +1,45 @@
+{
+  "slug": "json-escape",
+  "tests": [
+    {
+      "name": "هروب",
+      "params": {
+        "text": "a\"b\nc",
+        "mode": "escape"
+      },
+      "expect": {
+        "text": "a\\\"b\\nc"
+      }
+    },
+    {
+      "name": "إلغاء هروب",
+      "params": {
+        "text": "a\\\"b\\nc",
+        "mode": "unescape"
+      },
+      "expect": {
+        "text": "a\"b\nc"
+      }
+    },
+    {
+      "name": "عربي",
+      "params": {
+        "text": "مرحبا",
+        "mode": "escape"
+      },
+      "expect": {
+        "text": "مرحبا"
+      }
+    },
+    {
+      "name": "فارغ",
+      "params": {
+        "text": "",
+        "mode": "escape"
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

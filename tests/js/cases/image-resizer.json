@@ -1,0 +1,1 @@
+{"slug":"image-resizer","tests":[{"name":"حفظ النسبة","params":{"width":400,"height":"","sourceWidth":200,"sourceHeight":100},"expect":{"width":400,"height":200}},{"name":"أبعاد موجبة","params":{"width":0,"height":0},"expect":{"error":true}}]}

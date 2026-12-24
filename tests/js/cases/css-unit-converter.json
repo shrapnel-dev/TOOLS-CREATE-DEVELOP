@@ -1,0 +1,8 @@
+{
+  "slug": "css-unit-converter",
+  "tests": [
+    { "name": "px إلى rem", "params": { "value": 32, "from": "px", "to": "rem", "root": 16 }, "expect": { "result": 2 } },
+    { "name": "rem إلى px", "params": { "value": 1.5, "from": "rem", "to": "px", "root": 16 }, "expect": { "result": 24 } },
+    { "name": "وحدة غير مدعومة", "params": { "value": 1, "from": "vw", "to": "px" }, "expect": { "error": true } }
+  ]
+}

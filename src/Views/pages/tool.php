@@ -23,7 +23,7 @@
     </div>
   </div>
   <div class="tool-head-actions">
-    <button type="button" class="btn btn-ghost btn-icon" id="tool-favorite" aria-label="<?= $view->e($lang->get('tool.favorite_add')) ?>" aria-pressed="false" data-slug="<?= $view->e($tool['slug']) ?>">
+    <button type="button" class="btn btn-ghost btn-icon" id="tool-favorite" aria-label="<?= $view->e($lang->get('tool.favorite_add')) ?>" aria-pressed="false" data-slug="<?= $view->e($tool['slug']) ?>" data-share-state="<?= !empty($tool['share_state']) ? 'true' : 'false' ?>">
       <svg class="icon" aria-hidden="true"><use href="/assets/icons/sprite.svg#icon-star"></use></svg>
     </button>
     <button type="button" class="btn btn-secondary" id="tool-copy-link">
@@ -33,7 +33,7 @@
   </div>
 </header>
 
-<div id="tool-root" class="tool-root" data-slug="<?= $view->e($tool['slug']) ?>"></div>
+<div id="tool-root" class="tool-root" data-slug="<?= $view->e($tool['slug']) ?>" data-share-state="<?= !empty($tool['share_state']) ? 'true' : 'false' ?>"></div>
 
 <?php if ($related !== []): ?>
   <section class="related" aria-labelledby="related-title">

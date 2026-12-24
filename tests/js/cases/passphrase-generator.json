@@ -1,0 +1,36 @@
+{
+  "slug": "passphrase-generator",
+  "tests": [
+    {
+      "name": "٤ كلمات",
+      "params": {
+        "words": 4,
+        "separator": "-",
+        "lang": "en"
+      },
+      "expect": {
+        "count": 4
+      }
+    },
+    {
+      "name": "فاصل مخصص",
+      "params": {
+        "words": 3,
+        "separator": "_",
+        "lang": "en"
+      },
+      "expect": {
+        "count": 3
+      }
+    },
+    {
+      "name": "عدد غير صالح",
+      "params": {
+        "words": 1
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

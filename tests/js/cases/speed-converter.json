@@ -1,0 +1,7 @@
+{
+  "slug": "speed-converter",
+  "tests": [
+    { "name": "كم/س إلى م/ث", "params": { "value": 36, "from": "kph", "to": "mps" }, "expect": { "result": 10 } },
+    { "name": "ميل/س إلى كم/س", "params": { "value": 1, "from": "mph", "to": "kph" }, "expect": { "result": 1.609344 } }
+  ]
+}

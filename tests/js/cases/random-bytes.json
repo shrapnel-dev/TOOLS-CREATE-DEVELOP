@@ -1,0 +1,7 @@
+{
+  "slug": "random-bytes",
+  "tests": [
+    { "name": "hex 16 بايت", "params": { "length": 16, "format": "hex" }, "expect": { "length": 16, "format": "hex" } },
+    { "name": "طول غير صالح", "params": { "length": 0 }, "expect": { "error": true } }
+  ]
+}

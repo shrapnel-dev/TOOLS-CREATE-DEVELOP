@@ -1,0 +1,24 @@
+{
+  "slug": "svg-optimizer",
+  "tests": [
+    {
+      "name": "تنظيف SVG",
+      "params": {
+        "text": "<svg> <!-- x --> <metadata>a</metadata> <rect width=\"10\" /> </svg>"
+      },
+      "expect": {
+        "optimizedSize": 30,
+        "saved": 36
+      }
+    },
+    {
+      "name": "ليست SVG",
+      "params": {
+        "text": "hello"
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

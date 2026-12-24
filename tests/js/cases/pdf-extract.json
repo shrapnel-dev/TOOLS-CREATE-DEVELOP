@@ -1,0 +1,1 @@
+{"slug":"pdf-extract","tests":[{"name":"استخراج","params":{"pageCount":5,"pages":"2-4"},"expect":{"pages":3}},{"name":"صفحة خارج المدى","params":{"pageCount":5,"pages":"8"},"expect":{"error":true}}]}

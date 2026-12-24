@@ -1,0 +1,10 @@
+{
+  "slug": "unicode-escape",
+  "tests": [
+    { "name": "هروب عربي", "params": { "text": "ب", "mode": "encode" }, "expect": { "text": "\\u0628" } },
+    { "name": "إلغاء هروب", "params": { "text": "\\u0628\\u0631", "mode": "decode" }, "expect": { "text": "بر" } },
+    { "name": "إيموجي أزواج", "params": { "text": "👋", "mode": "encode" }, "expect": { "text": "\\ud83d\\udc4b" } },
+    { "name": "لاتيني يبقى", "params": { "text": "abc", "mode": "encode" }, "expect": { "text": "abc" } },
+    { "name": "فارغ", "params": { "text": "", "mode": "encode" }, "expect": { "error": true } }
+  ]
+}

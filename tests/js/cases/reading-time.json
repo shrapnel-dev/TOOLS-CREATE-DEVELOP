@@ -1,0 +1,26 @@
+{
+  "slug": "reading-time",
+  "tests": [
+    {
+      "name": "نص عربي",
+      "params": {
+        "text": "مرحبا بالعالم هذا نص تجريبي",
+        "wpmAr": 200,
+        "wpmEn": 250
+      },
+      "expect": {
+        "words": 5,
+        "seconds": 2
+      }
+    },
+    {
+      "name": "نص فارغ",
+      "params": {
+        "text": ""
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

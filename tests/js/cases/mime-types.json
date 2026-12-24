@@ -1,0 +1,9 @@
+{
+  "slug": "mime-types",
+  "tests": [
+    { "name": "بحث بامتداد", "params": { "text": ".pdf" }, "expect": { "count": 1 } },
+    { "name": "بحث بنوع", "params": { "text": "image/" }, "expect": { "count": 7 } },
+    { "name": "كل الأنواع", "params": { "text": "" }, "expect": { "count": 24 } },
+    { "name": "لا نتائج", "params": { "text": ".zzz" }, "expect": { "count": 0 } }
+  ]
+}

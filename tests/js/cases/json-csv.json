@@ -1,0 +1,10 @@
+{
+  "slug": "json-csv",
+  "tests": [
+    { "name": "JSON إلى CSV", "params": { "text": "[{\"a\":1,\"b\":\"x\"},{\"a\":2,\"b\":\"y\"}]", "direction": "json-to-csv" }, "expect": { "text": "a,b\n1,x\n2,y" } },
+    { "name": "CSV إلى JSON", "params": { "text": "a,b\n1,x\n2,y", "direction": "csv-to-json" }, "expect": { "text": "[\n  {\n    \"a\": \"1\",\n    \"b\": \"x\"\n  },\n  {\n    \"a\": \"2\",\n    \"b\": \"y\"\n  }\n]" } },
+    { "name": "قيم فيها فاصلة", "params": { "text": "[{\"a\":\"x,y\"}]", "direction": "json-to-csv" }, "expect": { "text": "a\n\"x,y\"" } },
+    { "name": "JSON غير مصفوفة كائنات", "params": { "text": "{\"a\":1}", "direction": "json-to-csv" }, "expect": { "error": true } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

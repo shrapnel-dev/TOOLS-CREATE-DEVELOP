@@ -1,0 +1,1 @@
+{"slug":"quick-notes","tests":[{"name":"حفظ ملاحظة","params":{"text":"فكرة جديدة"},"expect":{"words":2,"saved":true}},{"name":"فارغ","params":{"text":""},"expect":{"error":true}}]}

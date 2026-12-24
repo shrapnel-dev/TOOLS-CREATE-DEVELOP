@@ -1,0 +1,1 @@
+{"slug":"pomodoro","tests":[{"name":"بداية جلسة","params":{"phase":"work","workMinutes":25,"breakMinutes":5,"elapsedSeconds":0},"expect":{"remaining":1500,"formatted":"00:25:00","nextPhase":"break"}},{"name":"مدة غير صالحة","params":{"workMinutes":0},"expect":{"error":true}}]}

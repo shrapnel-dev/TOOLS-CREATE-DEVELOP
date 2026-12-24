@@ -1,0 +1,8 @@
+{
+  "slug": "aspect-ratio",
+  "tests": [
+    { "name": "من نسبة", "params": { "mode": "from-ratio", "width": 1600, "ratioW": 16, "ratioH": 9 }, "expect": { "height": 900, "ratio": "16:9" } },
+    { "name": "من أبعاد", "params": { "mode": "from-dimensions", "width": 800, "height": 600 }, "expect": { "ratio": "4:3" } },
+    { "name": "عرض غير صالح", "params": { "width": -1 }, "expect": { "error": true } }
+  ]
+}

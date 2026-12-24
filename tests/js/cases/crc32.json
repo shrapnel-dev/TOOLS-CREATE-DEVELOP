@@ -1,0 +1,7 @@
+{
+  "slug": "crc32",
+  "tests": [
+    { "name": "قيمة تحقق معيارية", "params": { "text": "123456789" }, "expect": { "hex": "CBF43926" } },
+    { "name": "نص فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

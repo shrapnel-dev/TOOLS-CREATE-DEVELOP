@@ -1,0 +1,8 @@
+{
+  "slug": "sql-formatter",
+  "tests": [
+    { "name": "تنسيق استعلام", "params": { "text": "select * from users where id = 1" }, "expect": { "text": "SELECT *\nFROM users\nWHERE id = 1" } },
+    { "name": "AND في سطر", "params": { "text": "select a from t where x = 1 and y = 2" }, "expect": { "text": "SELECT a\nFROM t\nWHERE x = 1\n  AND y = 2" } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

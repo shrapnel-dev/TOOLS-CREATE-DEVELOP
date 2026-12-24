@@ -1,0 +1,8 @@
+{
+  "slug": "aes-encrypt",
+  "tests": [
+    { "name": "نص فارغ", "params": { "text": "", "password": "secret123" }, "expect": { "error": true } },
+    { "name": "كلمة سر قصيرة", "params": { "text": "abc", "password": "short" }, "expect": { "error": true } },
+    { "name": "كلمة سر فارغة", "params": { "text": "abc", "password": "" }, "expect": { "error": true } }
+  ]
+}

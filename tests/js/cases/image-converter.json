@@ -1,0 +1,1 @@
+{"slug":"image-converter","tests":[{"name":"صيغة صحيحة","params":{"format":"image/webp","quality":0.8},"expect":{"format":"image/webp","quality":0.8}},{"name":"صيغة غير مدعومة","params":{"format":"image/gif"},"expect":{"error":true}}]}

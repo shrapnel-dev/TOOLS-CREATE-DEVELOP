@@ -1,0 +1,1 @@
+{"slug":"image-saturation-hue","tests":[{"name":"بدون تغيير","params":{"pixels":{"width":1,"height":1,"data":[100,120,140,255]},"saturation":0,"hue":0},"expect":{"pixels":{"width":1,"height":1,"data":[100,120,140,255]}}},{"name":"تشبع خارج المدى","params":{"pixels":{"width":1,"height":1,"data":[0,0,0,255]},"saturation":200},"expect":{"error":true}}]}

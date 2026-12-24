@@ -1,0 +1,7 @@
+{
+  "slug": "roi-calculator",
+  "tests": [
+    { "name": "ROI", "params": { "investment": 1000, "annualReturn": 200 }, "expect": { "roi": 20, "paybackYears": 5 } },
+    { "name": "قيمة غير صالحة", "params": { "investment": 0, "annualReturn": 200 }, "expect": { "error": true } }
+  ]
+}

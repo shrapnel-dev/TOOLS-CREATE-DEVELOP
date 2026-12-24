@@ -1,0 +1,11 @@
+{
+  "slug": "text-binary",
+  "tests": [
+    { "name": "ثنائي", "params": { "text": "A", "mode": "encode", "format": "bits" }, "expect": { "text": "01000001" } },
+    { "name": "hex", "params": { "text": "A", "mode": "encode", "format": "hex" }, "expect": { "text": "41" } },
+    { "name": "فك ثنائي", "params": { "text": "01000001", "mode": "decode", "format": "bits" }, "expect": { "text": "A" } },
+    { "name": "فك hex", "params": { "text": "41", "mode": "decode", "format": "hex" }, "expect": { "text": "A" } },
+    { "name": "قيم غير صالحة", "params": { "text": "xyz", "mode": "decode", "format": "hex" }, "expect": { "error": true } },
+    { "name": "فارغ", "params": { "text": "", "mode": "encode" }, "expect": { "error": true } }
+  ]
+}

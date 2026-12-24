@@ -1,0 +1,1 @@
+{"slug":"palette-extractor","tests":[{"name":"لوحة بسيطة","params":{"pixels":{"width":2,"height":1,"data":[255,0,0,255,0,0,255,255]},"count":2},"expect":{"count":2}},{"name":"بيانات فارغة","params":{"pixels":{"width":1,"height":1,"data":[]}},"expect":{"error":true}}]}

@@ -1,0 +1,1 @@
+{"slug":"pdf-watermark","tests":[{"name":"علامة مائية","params":{"pageCount":2,"text":"CONFIDENTIAL","opacity":0.3},"expect":{"pages":2,"opacity":0.3}},{"name":"نص فارغ","params":{"text":""},"expect":{"error":true}}]}

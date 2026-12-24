@@ -1,0 +1,9 @@
+{
+  "slug": "mac-formatter",
+  "tests": [
+    { "name": "تنسيق MAC", "params": { "text": "001a2b3c4d5e" }, "expect": { "valid": true, "colon": "00:1A:2B:3C:4D:5E", "vendor": "Cisco" } },
+    { "name": "MAC بشرطات", "params": { "text": "00-1A-2B-3C-4D-5E" }, "expect": { "valid": true } },
+    { "name": "MAC غير صالح", "params": { "text": "xyz" }, "expect": { "error": true } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "xml-formatter",
+  "tests": [
+    { "name": "تنسيق بسيط", "params": { "text": "<root><a>1</a><b/></root>", "indent": 2 }, "expect": { "text": "<root>\n  <a>\n    1\n  </a>\n  <b/>\n</root>" } },
+    { "name": "إغلاق غير مطابق", "params": { "text": "<root><a></root>" }, "expect": { "error": true } },
+    { "name": "وسم غير مغلق", "params": { "text": "<root><a>" }, "expect": { "error": true } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } },
+    { "name": "إعلان XML", "params": { "text": "<?xml version=\"1.0\"?><root><a/></root>" }, "expect": { "text": "<?xml version=\"1.0\"?>\n<root>\n  <a/>\n</root>" } }
+  ]
+}

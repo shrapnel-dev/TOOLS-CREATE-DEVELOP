@@ -1,0 +1,1 @@
+{"slug":"image-color-picker","tests":[{"name":"بكسل أحمر","params":{"pixels":{"width":1,"height":1,"data":[255,0,0,255]},"x":0,"y":0},"expect":{"hex":"#FF0000","rgb":{"r":255,"g":0,"b":0}}},{"name":"إحداثي خارج","params":{"pixels":{"width":1,"height":1,"data":[0,0,0,255]},"x":2},"expect":{"error":true}}]}

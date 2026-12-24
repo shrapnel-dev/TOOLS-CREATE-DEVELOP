@@ -1,0 +1,10 @@
+{
+  "slug": "regex-tester",
+  "tests": [
+    { "name": "أرقام", "params": { "pattern": "\\d+", "text": "a12b345" }, "expect": { "count": 2 } },
+    { "name": "مجموعات", "params": { "pattern": "(\\w+)@(\\w+)", "text": "a@b" }, "expect": { "count": 1 } },
+    { "name": "لا تطابق", "params": { "pattern": "z", "text": "abc" }, "expect": { "count": 0 } },
+    { "name": "نمط غير صالح", "params": { "pattern": "(", "text": "x" }, "expect": { "error": true } },
+    { "name": "نمط فارغ", "params": { "pattern": "", "text": "x" }, "expect": { "error": true } }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "slug": "box-shadow-generator",
+  "tests": [
+    { "name": "ظل افتراضي", "params": { "x": 4, "y": 4, "blur": 16, "spread": 0, "color": "#15181D" }, "expect": { "css": "box-shadow: 4px 4px 16px 0px #15181D;" } },
+    { "name": "لون غير صالح", "params": { "color": "blue" }, "expect": { "error": true } }
+  ]
+}

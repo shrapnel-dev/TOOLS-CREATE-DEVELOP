@@ -1,0 +1,41 @@
+{
+  "slug": "json-minify",
+  "tests": [
+    {
+      "name": "تصغير",
+      "params": {
+        "text": "{ \"a\": 1, \"b\": [1, 2] }"
+      },
+      "expect": {
+        "text": "{\"a\":1,\"b\":[1,2]}"
+      }
+    },
+    {
+      "name": "تقرير التوفير",
+      "params": {
+        "text": "{ \"a\": 1 }"
+      },
+      "expect": {
+        "savedPercent": 30
+      }
+    },
+    {
+      "name": "فارغ",
+      "params": {
+        "text": ""
+      },
+      "expect": {
+        "error": true
+      }
+    },
+    {
+      "name": "غير صالح",
+      "params": {
+        "text": "{x}"
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

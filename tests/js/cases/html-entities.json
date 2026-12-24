@@ -1,0 +1,9 @@
+{
+  "slug": "html-entities",
+  "tests": [
+    { "name": "ترميز رموز", "params": { "text": "<a>", "mode": "encode" }, "expect": { "text": "&lt;a&gt;" } },
+    { "name": "ترميز عربي عددي", "params": { "text": "ب", "mode": "encode", "named": false }, "expect": { "text": "&#1576;" } },
+    { "name": "فك", "params": { "text": "&lt;a&gt; &amp; &#1576;", "mode": "decode" }, "expect": { "text": "<a> & ب" } },
+    { "name": "فارغ", "params": { "text": "", "mode": "encode" }, "expect": { "error": true } }
+  ]
+}

@@ -33,9 +33,11 @@ grep -c 'lab-card' /tmp/home.html | grep -q '^8$' && echo "PASS: exactly 8 lab c
 code=$(curl -s -o /tmp/404.html -w '%{http_code}' "$BASE/no-such-page")
 check "GET /no-such-page" "404" "$code"
 code=$(curl -s -o /dev/null -w '%{http_code}' "$BASE/tools/json-formatter")
-check "GET /tools/json-formatter (phase 0: no page yet)" "404" "$code"
+check "GET /tools/json-formatter" "200" "$code"
+code=$(curl -s -o /dev/null -w '%{http_code}' "$BASE/tools/pdf-to-images")
+check "GET /tools/pdf-to-images (blocked tool stays unavailable)" "404" "$code"
 
-for asset in assets/css/tokens.css assets/css/base.css assets/css/components.css assets/css/pages.css assets/css/fonts.css assets/js/core/theme.js assets/js/core/theme-init.js assets/js/core/store.js assets/icons/sprite.svg assets/img/logo-full.svg assets/img/logo-simple.svg assets/img/favicon.svg assets/fonts/Cairo-arabic.woff2; do
+for asset in assets/css/tokens.css assets/css/base.css assets/css/components.css assets/css/pages.css assets/css/fonts.css assets/js/core/theme.js assets/js/core/theme-init.js assets/js/core/store.js assets/js/core/vendor.js assets/vendor/pdf-lib.min.js assets/vendor/qrcode.js assets/vendor/jsQR.js assets/vendor/jszip.min.js assets/icons/sprite.svg assets/img/logo-full.svg assets/img/logo-simple.svg assets/img/favicon.svg assets/fonts/Cairo-arabic.woff2; do
   code=$(curl -s -o /dev/null -w '%{http_code}' "$BASE/$asset")
   check "GET /$asset" "200" "$code"
 done

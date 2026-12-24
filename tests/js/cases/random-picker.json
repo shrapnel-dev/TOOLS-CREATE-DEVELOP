@@ -1,0 +1,1 @@
+{"slug":"random-picker","tests":[{"name":"اختيار","params":{"options":"a,b,c","index":1},"expect":{"selected":"b","index":1}},{"name":"قائمة قصيرة","params":{"options":"a"},"expect":{"error":true}}]}

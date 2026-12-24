@@ -1,0 +1,1 @@
+{"slug":"pdf-info","tests":[{"name":"معلومات PDF","params":{"pageCount":3,"title":"Demo"},"expect":{"pages":3,"title":"Demo"}},{"name":"صفحات غير صالحة","params":{"pageCount":0},"expect":{"error":true}}]}

@@ -1,0 +1,7 @@
+{
+  "slug": "salt-generator",
+  "tests": [
+    { "name": "ملح 128 بت", "params": { "bits": 128, "format": "hex" }, "expect": { "bits": 128 } },
+    { "name": "بتات غير صالحة", "params": { "bits": 100 }, "expect": { "error": true } }
+  ]
+}

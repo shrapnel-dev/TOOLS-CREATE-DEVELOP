@@ -34,6 +34,11 @@ Security::sendHeaders();
 
 $path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
 
+if ($path === '/api/bcrypt') {
+  BcryptController::handle();
+  return;
+}
+
 $router = new Router();
 $router->get('/', fn() => $controller->home());
 $router->get('/labs', fn() => $controller->labs());
@@ -47,6 +52,7 @@ $router->get('/settings', fn() => $controller->settings());
 $router->get('/favorites', fn() => $controller->favorites());
 $router->get('/history', fn() => $controller->history());
 $router->get('/registry.json', fn() => $controller->registryJson());
+$router->get('/sitemap.xml', fn() => $controller->sitemap());
 $router->get('/404', fn() => $controller->notFound());
 
 $result = $router->dispatch($path);

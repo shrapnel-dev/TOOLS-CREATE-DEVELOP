@@ -1,0 +1,9 @@
+{
+  "slug": "statistics",
+  "tests": [
+    { "name": "إحصاء بسيط", "params": { "text": "1 2 3 4 5" }, "expect": { "mean": 3, "median": 3, "range": 4, "count": 5 } },
+    { "name": "وسيط زوجي", "params": { "text": "1,2,3,4" }, "expect": { "median": 2.5, "mean": 2.5 } },
+    { "name": "انحراف معياري", "params": { "text": "2 4 4 4 5 5 7 9" }, "expect": { "mean": 5, "stdDev": 2 } },
+    { "name": "لا أرقام", "params": { "text": "abc" }, "expect": { "error": true } }
+  ]
+}

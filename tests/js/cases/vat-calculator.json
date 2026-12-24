@@ -1,0 +1,8 @@
+{
+  "slug": "vat-calculator",
+  "tests": [
+    { "name": "إضافة ضريبة", "params": { "amount": 100, "rate": 15, "direction": "add" }, "expect": { "tax": 15, "total": 115 } },
+    { "name": "استخراج ضريبة", "params": { "amount": 115, "rate": 15, "direction": "extract" }, "expect": { "net": 100, "tax": 15 } },
+    { "name": "نسبة غير صالحة", "params": { "amount": 100, "rate": 150 }, "expect": { "error": true } }
+  ]
+}

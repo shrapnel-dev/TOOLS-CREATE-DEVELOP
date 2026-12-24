@@ -1,0 +1,8 @@
+{
+  "slug": "contrast-checker",
+  "tests": [
+    { "name": "أبيض وأسود", "params": { "a": "#FFFFFF", "b": "#000000" }, "expect": { "ratio": 21, "aaNormal": true, "aaaNormal": true } },
+    { "name": "تباين منخفض", "params": { "a": "#777777", "b": "#FFFFFF" }, "expect": { "aaNormal": false } },
+    { "name": "لون غير صالح", "params": { "a": "red", "b": "#FFFFFF" }, "expect": { "error": true } }
+  ]
+}

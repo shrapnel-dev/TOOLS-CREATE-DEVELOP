@@ -1,0 +1,9 @@
+{
+  "slug": "ip-subnet",
+  "tests": [
+    { "name": "شبكة 24", "params": { "text": "192.168.1.10", "cidr": 24 }, "expect": { "network": "192.168.1.0", "broadcast": "192.168.1.255", "hosts": 254 } },
+    { "name": "شبكة 30", "params": { "text": "10.0.0.5", "cidr": 30 }, "expect": { "network": "10.0.0.4", "broadcast": "10.0.0.7", "hosts": 2 } },
+    { "name": "IP غير صالح", "params": { "text": "999.1.1.1" }, "expect": { "error": true } },
+    { "name": "CIDR غير صالح", "params": { "text": "10.0.0.1", "cidr": 33 }, "expect": { "error": true } }
+  ]
+}

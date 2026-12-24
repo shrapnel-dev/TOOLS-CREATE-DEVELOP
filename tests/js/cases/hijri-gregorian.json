@@ -1,0 +1,9 @@
+{
+  "slug": "hijri-gregorian",
+  "tests": [
+    { "name": "ميلادي إلى هجري", "params": { "text": "2024-01-01", "direction": "g-to-h" }, "expect": { "hijri": { "year": 1445, "month": 6, "day": 20 } } },
+    { "name": "هجري إلى ميلادي", "params": { "text": "1445-06-20", "direction": "h-to-g" }, "expect": { "gregorian": { "year": 2024, "month": 1, "day": 1 } } },
+    { "name": "تاريخ غير صالح", "params": { "text": "xyz" }, "expect": { "error": true } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

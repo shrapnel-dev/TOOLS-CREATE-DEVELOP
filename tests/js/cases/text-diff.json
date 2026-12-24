@@ -1,0 +1,9 @@
+{
+  "slug": "text-diff",
+  "tests": [
+    { "name": "تغيير سطر", "params": { "a": "x\ny", "b": "x\nz" }, "expect": { "text": "  x\n- y\n+ z", "added": 1, "removed": 1 } },
+    { "name": "متطابقان", "params": { "a": "x", "b": "x" }, "expect": { "text": "  x", "added": 0, "removed": 0 } },
+    { "name": "إضافة", "params": { "a": "x", "b": "x\ny" }, "expect": { "added": 1, "removed": 0 } },
+    { "name": "مدخلان فارغان", "params": { "a": "", "b": "" }, "expect": { "error": true } }
+  ]
+}

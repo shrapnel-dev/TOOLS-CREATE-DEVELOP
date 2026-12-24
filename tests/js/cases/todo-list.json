@@ -1,0 +1,1 @@
+{"slug":"todo-list","tests":[{"name":"إضافة مهمة","params":{"action":"add","text":"مراجعة الكود","items":[]},"expect":{"count":1,"completed":0}},{"name":"مهمة فارغة","params":{"action":"add","text":"","items":[]},"expect":{"error":true}}]}

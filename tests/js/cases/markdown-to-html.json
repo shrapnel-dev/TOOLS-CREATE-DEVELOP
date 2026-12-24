@@ -1,0 +1,8 @@
+{
+  "slug": "markdown-to-html",
+  "tests": [
+    { "name": "تحويل بسيط", "params": { "text": "hello **world**" }, "expect": { "text": "<p>hello <strong>world</strong></p>" } },
+    { "name": "كود", "params": { "text": "```\n<a>\n```" }, "expect": { "text": "<pre><code>&lt;a&gt;</code></pre>" } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

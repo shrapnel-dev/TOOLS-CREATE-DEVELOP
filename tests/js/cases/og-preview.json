@@ -1,0 +1,25 @@
+{
+  "slug": "og-preview",
+  "tests": [
+    {
+      "name": "بطاقة OG",
+      "params": {
+        "title": "My Page",
+        "description": "desc",
+        "url": "https://x.com/page"
+      },
+      "expect": {
+        "valid": true
+      }
+    },
+    {
+      "name": "عنوان فارغ",
+      "params": {
+        "title": ""
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "slug": "glass-generator",
+  "tests": [
+    { "name": "زجاجي", "params": { "bg": "rgba(255,255,255,0.1)", "blur": 12, "border": "rgba(255,255,255,0.2)" }, "expect": { "css": ".glass {\n  background: rgba(255,255,255,0.1);\n  backdrop-filter: blur(12px);\n  -webkit-backdrop-filter: blur(12px);\n  border: 1px solid rgba(255,255,255,0.2);\n  border-radius: 16px;\n}" } },
+    { "name": "ضبابية غير صالحة", "params": { "blur": 200 }, "expect": { "error": true } }
+  ]
+}

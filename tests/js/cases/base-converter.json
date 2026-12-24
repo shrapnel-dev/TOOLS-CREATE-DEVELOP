@@ -1,0 +1,51 @@
+{
+  "slug": "base-converter",
+  "tests": [
+    {
+      "name": "عشري إلى ثنائي",
+      "params": {
+        "text": "10",
+        "from": 10,
+        "to": 2
+      },
+      "expect": {
+        "text": "1010",
+        "value": 10
+      }
+    },
+    {
+      "name": "ثنائي إلى عشري",
+      "params": {
+        "text": "1010",
+        "from": 2,
+        "to": 10
+      },
+      "expect": {
+        "text": "10",
+        "value": 10
+      }
+    },
+    {
+      "name": "ست عشري",
+      "params": {
+        "text": "FF",
+        "from": 16,
+        "to": 10
+      },
+      "expect": {
+        "value": 255
+      }
+    },
+    {
+      "name": "رقم غير صالح",
+      "params": {
+        "text": "2",
+        "from": 2,
+        "to": 10
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

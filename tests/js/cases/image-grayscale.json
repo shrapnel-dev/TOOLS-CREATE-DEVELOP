@@ -1,0 +1,1 @@
+{"slug":"image-grayscale","tests":[{"name":"رمادي","params":{"pixels":{"width":1,"height":1,"data":[255,0,0,255]},"amount":1},"expect":{"pixels":{"width":1,"height":1,"data":[76,76,76,255]}}},{"name":"شدة غير صالحة","params":{"pixels":{"width":1,"height":1,"data":[0,0,0,255]},"amount":2},"expect":{"error":true}}]}

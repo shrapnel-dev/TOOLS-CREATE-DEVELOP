@@ -1,0 +1,35 @@
+{
+  "slug": "meta-tags-generator",
+  "tests": [
+    {
+      "name": "وسوم",
+      "params": {
+        "title": "My Page",
+        "description": "desc",
+        "url": "https://x.com",
+        "image": "https://x.com/img.png"
+      },
+      "expect": {
+        "count": 8
+      }
+    },
+    {
+      "name": "XSS في العنوان مُهرب",
+      "params": {
+        "title": "<script>alert(1)</script>"
+      },
+      "expect": {
+        "safe": true
+      }
+    },
+    {
+      "name": "عنوان فارغ",
+      "params": {
+        "title": ""
+      },
+      "expect": {
+        "error": true
+      }
+    }
+  ]
+}

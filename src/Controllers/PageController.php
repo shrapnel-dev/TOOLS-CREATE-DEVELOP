@@ -174,13 +174,42 @@ final class PageController
         }
         $lab = $this->registry->findLab($tool['lab']);
         $title = $tool['name_ar'] . ' — مجاناً وبدون تسجيل';
+        $bodyAttrs = 'data-tool-slug="' . htmlspecialchars($slug, ENT_QUOTES) . '"';
+        if ($slug === 'bcrypt-hash') {
+            $bodyAttrs .= ' data-csrf-token="' . htmlspecialchars(BcryptController::csrfToken(), ENT_QUOTES) . '"';
+        }
         return $this->page('pages.tool', $title, $tool['desc_ar'], [
             'tool' => $tool,
             'lab' => $lab,
             'related' => $this->registry->related($slug),
             'bodyClass' => 'page-tool',
-            'bodyAttrs' => 'data-tool-slug="' . htmlspecialchars($slug, ENT_QUOTES) . '"',
+            'bodyAttrs' => $bodyAttrs,
         ]);
+    }
+
+    public function sitemap(): string
+    {
+        $host = $_SERVER['HTTP_HOST'] ?? 'localhost:8080';
+        if (!preg_match('/^[a-zA-Z0-9.:-]+$/', $host)) {
+            $host = 'localhost:8080';
+        }
+        $https = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') || (($_SERVER['SERVER_PORT'] ?? '') === '443');
+        $base = ($https ? 'https' : 'http') . '://' . $host;
+        $paths = ['/', '/labs', '/tools', '/about', '/privacy', '/settings'];
+        foreach ($this->registry->labs() as $lab) {
+            $paths[] = '/lab/' . $lab['id'];
+        }
+        foreach ($this->registry->filter(null, null, null, null, 'done') as $tool) {
+            $paths[] = '/tools/' . $tool['slug'];
+        }
+        $xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
+        $xml .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
+        foreach ($paths as $path) {
+            $xml .= '  <url><loc>' . htmlspecialchars($base . $path, ENT_XML1 | ENT_QUOTES, 'UTF-8') . '</loc></url>' . "\n";
+        }
+        $xml .= '</urlset>' . "\n";
+        header('Content-Type: application/xml; charset=utf-8');
+        return $xml;
     }
 
     public function registryJson(): string

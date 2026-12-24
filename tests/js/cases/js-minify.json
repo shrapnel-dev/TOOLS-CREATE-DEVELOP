@@ -1,0 +1,8 @@
+{
+  "slug": "js-minify",
+  "tests": [
+    { "name": "إزالة تعليقات", "params": { "text": "// hello\nconst a = 1; /* x */\nconsole.log(a);" }, "expect": { "text": "const a = 1;\nconsole.log(a);" } },
+    { "name": "رابط داخل string لا يتأثر", "params": { "text": "const u = \"http://x\";" }, "expect": { "text": "const u = \"http://x\";" } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

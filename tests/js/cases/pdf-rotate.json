@@ -1,0 +1,1 @@
+{"slug":"pdf-rotate","tests":[{"name":"تدوير","params":{"pageCount":3,"pages":"1-2","degrees":90},"expect":{"pages":2,"degrees":90}},{"name":"زاوية غير صالحة","params":{"degrees":45},"expect":{"error":true}}]}

@@ -1,0 +1,9 @@
+{
+  "slug": "percentage-calculator",
+  "tests": [
+    { "name": "أ من ب", "params": { "mode": "whatPercent", "a": 25, "b": 200 }, "expect": { "result": 12.5 } },
+    { "name": "نسبة من قيمة", "params": { "mode": "percentOf", "a": 20, "b": 150 }, "expect": { "result": 30 } },
+    { "name": "تغير", "params": { "mode": "change", "a": 100, "b": 150 }, "expect": { "result": 50 } },
+    { "name": "ب صفر", "params": { "mode": "whatPercent", "a": 1, "b": 0 }, "expect": { "error": true } }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "discount-calculator",
+  "tests": [
+    { "name": "خصم واحد", "params": { "price": 200, "discount1": 25 }, "expect": { "final": 150, "saved": 50 } },
+    { "name": "خصمان", "params": { "price": 100, "discount1": 10, "discount2": 10 }, "expect": { "final": 81, "saved": 19 } },
+    { "name": "نسبة خارج المدى", "params": { "price": 100, "discount1": 120 }, "expect": { "error": true } }
+  ]
+}

@@ -1,0 +1,1 @@
+{"slug":"images-to-pdf","tests":[{"name":"صور إلى PDF","params":{"images":["iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII="]},"expect":{"pages":1}},{"name":"لا صور","params":{"images":[]},"expect":{"error":true}}]}

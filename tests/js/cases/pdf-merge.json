@@ -1,0 +1,1 @@
+{"slug":"pdf-merge","tests":[{"name":"دمج ملفين","params":{"pageCounts":[2,3]},"expect":{"pages":5}},{"name":"ملف واحد غير كاف","params":{"pageCounts":[2]},"expect":{"error":true}}]}

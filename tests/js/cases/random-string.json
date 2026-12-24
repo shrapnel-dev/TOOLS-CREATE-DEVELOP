@@ -1,0 +1,8 @@
+{
+  "slug": "random-string",
+  "tests": [
+    { "name": "نص 16", "params": { "length": 16 }, "expect": { "valid": true } },
+    { "name": "أرقام فقط", "params": { "length": 8, "set": "numeric" }, "expect": { "valid": true } },
+    { "name": "طول غير صالح", "params": { "length": 0 }, "expect": { "error": true } }
+  ]
+}

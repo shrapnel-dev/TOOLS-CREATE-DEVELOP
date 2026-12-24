@@ -1,0 +1,1 @@
+{"slug":"favicon-generator","tests":[{"name":"حزمة أيقونات","params":{"sizes":"16,32,32,180"},"expect":{"count":3,"files":[16,32,180]}},{"name":"مقاسات غير صالحة","params":{"sizes":"0,abc"},"expect":{"error":true}}]}

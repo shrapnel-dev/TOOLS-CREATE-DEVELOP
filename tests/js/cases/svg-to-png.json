@@ -1,0 +1,1 @@
+{"slug":"svg-to-png","tests":[{"name":"أبعاد PNG","params":{"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>","width":100,"height":100},"expect":{"width":100,"height":100}},{"name":"SVG غير صالح","params":{"svg":"hello"},"expect":{"error":true}}]}

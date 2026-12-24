@@ -1,0 +1,1 @@
+{"slug":"expense-tracker","tests":[{"name":"إضافة مصروف","params":{"action":"add","expenses":[],"expense":{"name":"غداء","amount":25,"category":"طعام","date":"2024-01-01"}},"expect":{"total":25}},{"name":"مبلغ غير صالح","params":{"action":"add","expenses":[],"expense":{"name":"x","amount":0}},"expect":{"error":true}}]}

@@ -1,0 +1,7 @@
+{
+  "slug": "php-formatter",
+  "tests": [
+    { "name": "تنسيق بسيط", "params": { "text": "<?php if($a){echo 1;} ?>" }, "expect": { "text": "<?php if($a) {\n  echo 1;\n}\n?>" } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

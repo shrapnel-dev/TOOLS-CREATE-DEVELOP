@@ -1,0 +1,10 @@
+{
+  "slug": "timestamp-converter",
+  "tests": [
+    { "name": "ثوانٍ إلى تاريخ", "params": { "value": 0, "direction": "to-date", "unit": "s", "offsetHours": 0 }, "expect": { "timestamp": 0 } },
+    { "name": "تاريخ إلى ثوانٍ", "params": { "value": "1970-01-01 00:00:00", "direction": "to-timestamp" }, "expect": { "seconds": 0 } },
+    { "name": "مللي ثانية", "params": { "value": 1000, "direction": "to-date", "unit": "ms" }, "expect": { "timestamp": 1000 } },
+    { "name": "قيمة غير رقمية", "params": { "value": "abc", "direction": "to-date" }, "expect": { "error": true } },
+    { "name": "فارغ", "params": { "value": "", "direction": "to-date" }, "expect": { "error": true } }
+  ]
+}

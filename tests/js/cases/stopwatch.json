@@ -1,0 +1,1 @@
+{"slug":"stopwatch","tests":[{"name":"ساعة إيقاف","params":{"elapsedMs":65000,"laps":[1000]},"expect":{"formatted":"01:05.00","elapsedMs":65000}},{"name":"زمن سالب","params":{"elapsedMs":-1},"expect":{"error":true}}]}
