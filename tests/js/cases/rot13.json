@@ -1,0 +1,9 @@
+{
+  "slug": "rot13",
+  "tests": [
+    { "name": "تشفير", "params": { "text": "Hello" }, "expect": { "text": "Uryyb" } },
+    { "name": "ذهاب وإياب", "params": { "text": "Uryyb" }, "expect": { "text": "Hello" } },
+    { "name": "أرقام وعلامات تبقى", "params": { "text": "abc123!" }, "expect": { "text": "nop123!" } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } }
+  ]
+}

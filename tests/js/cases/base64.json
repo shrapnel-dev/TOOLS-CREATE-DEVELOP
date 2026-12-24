@@ -1,0 +1,11 @@
+{
+  "slug": "base64",
+  "tests": [
+    { "name": "ترميز لاتيني", "params": { "text": "Hello", "mode": "encode" }, "expect": { "text": "SGVsbG8=" } },
+    { "name": "فك ترميز", "params": { "text": "SGVsbG8=", "mode": "decode" }, "expect": { "text": "Hello" } },
+    { "name": "عربي UTF-8", "params": { "text": "مرحبا", "mode": "encode" }, "expect": { "text": "2YXYsdit2KjYpw==" } },
+    { "name": "عربي ذهاب وإياب", "params": { "text": "2YXYsdit2KjYpw==", "mode": "decode" }, "expect": { "text": "مرحبا" } },
+    { "name": "Base64 غير صالح", "params": { "text": "!!!not-base64!!!", "mode": "decode" }, "expect": { "error": true } },
+    { "name": "فارغ", "params": { "text": "", "mode": "encode" }, "expect": { "error": true } }
+  ]
+}

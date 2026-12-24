@@ -1,0 +1,10 @@
+{
+  "slug": "word-counter",
+  "tests": [
+    { "name": "نص بسيط", "params": { "text": "مرحبا بالعالم" }, "expect": { "words": 2, "characters": 13, "sentences": 1, "paragraphs": 1 } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } },
+    { "name": "مسافات زائدة", "params": { "text": "  أ   ب  " }, "expect": { "words": 2 } },
+    { "name": "جمل وفقرات", "params": { "text": "س1. س2!\n\nفقرة ثانية؟" }, "expect": { "sentences": 3, "paragraphs": 2 } },
+    { "name": "زمن قراءة", "params": { "text": "كلمة واحدة هنا" }, "expect": { "words": 3, "readingSeconds": 1 } }
+  ]
+}

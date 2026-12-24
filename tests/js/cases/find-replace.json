@@ -1,0 +1,11 @@
+{
+  "slug": "find-replace",
+  "tests": [
+    { "name": "استبدال عادي", "params": { "text": "أ ب أ", "find": "أ", "replace": "س", "caseSensitive": true }, "expect": { "text": "س ب س", "replacements": 2 } },
+    { "name": "بدون مراعاة الحالة", "params": { "text": "A a A", "find": "a", "replace": "x", "caseSensitive": false }, "expect": { "text": "x x x", "replacements": 3 } },
+    { "name": "regex", "params": { "text": "a1b22c", "find": "\\d+", "replace": "#", "useRegex": true }, "expect": { "text": "a#b#c", "replacements": 2 } },
+    { "name": "regex غير صالح", "params": { "text": "نص", "find": "([", "useRegex": true }, "expect": { "error": true } },
+    { "name": "لا تطابقات", "params": { "text": "abc", "find": "z", "replace": "x" }, "expect": { "text": "abc", "replacements": 0 } },
+    { "name": "نص فارغ", "params": { "text": "", "find": "a" }, "expect": { "error": true } }
+  ]
+}

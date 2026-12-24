@@ -1,0 +1,9 @@
+{
+  "slug": "reverse-text",
+  "tests": [
+    { "name": "عكس حروف لاتيني", "params": { "text": "abc", "mode": "chars" }, "expect": { "text": "cba" } },
+    { "name": "عكس كلمات", "params": { "text": "مرحبا بالعالم", "mode": "words" }, "expect": { "text": "بالعالم مرحبا" } },
+    { "name": "إيموجي يبقى سليماً", "params": { "text": "a👋b", "mode": "chars" }, "expect": { "text": "b👋a" } },
+    { "name": "فارغ", "params": { "text": "", "mode": "chars" }, "expect": { "error": true } }
+  ]
+}

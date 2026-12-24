@@ -1,0 +1,9 @@
+{
+  "slug": "dedupe-lines",
+  "tests": [
+    { "name": "إزالة مكرر مع ترتيب", "params": { "text": "ب\nأ\nب\nج", "keepOrder": true }, "expect": { "text": "ب\nأ\nج", "unique": 3, "duplicates": 1 } },
+    { "name": "بدون ترتيب (مرتب)", "params": { "text": "ب\nأ\nب", "keepOrder": false }, "expect": { "text": "أ\nب", "duplicates": 1 } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } },
+    { "name": "أسطر فارغة وتكرار مسافات", "params": { "text": " أ \n\nأ\nب", "keepOrder": true }, "expect": { "text": "أ\nب", "duplicates": 1 } }
+  ]
+}

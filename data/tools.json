@@ -72,7 +72,7 @@
         "format",
         "validate"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -354,7 +354,7 @@
         "encode",
         "decode"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -785,7 +785,7 @@
         "count",
         "words"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -810,7 +810,7 @@
         "lower",
         "convert"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -834,7 +834,7 @@
         "tashkeel",
         "diacritics"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -858,7 +858,7 @@
         "normalize",
         "normalise"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -883,7 +883,7 @@
         "remove",
         "join"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -909,7 +909,7 @@
         "remove",
         "duplicates"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -933,7 +933,7 @@
         "lines",
         "order"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -955,7 +955,7 @@
         "reverse",
         "text"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -979,7 +979,7 @@
         "permalink",
         "url"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -1050,7 +1050,7 @@
         "cipher",
         "encode"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -1073,7 +1073,7 @@
         "cipher",
         "shift"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -1096,7 +1096,7 @@
         "replace",
         "search"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -1120,7 +1120,7 @@
         "suffix",
         "lines"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -1143,7 +1143,7 @@
         "lines",
         "enumerate"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -1168,7 +1168,7 @@
         "whitespace",
         "clean"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -1192,7 +1192,7 @@
         "frequency",
         "count"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -1264,7 +1264,7 @@
         "tags",
         "text"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {
@@ -1337,7 +1337,7 @@
         "cleaner",
         "invisible"
       ],
-      "status": "todo",
+      "status": "done",
       "fav_enabled": true
     },
     {

@@ -13,12 +13,16 @@
   <link rel="stylesheet" href="<?= asset('assets/css/pages.css') ?>">
   <script src="<?= asset('assets/js/core/theme-init.js') ?>"></script>
 </head>
-<body class="<?= $view->e($bodyClass ?? '') ?>">
+<body class="<?= $view->e($bodyClass ?? '') ?>" <?= $bodyAttrs ?? '' ?>>
 <?php require $viewsPath . '/partials/header.php'; ?>
 <main id="main" class="container">
 <?= $content ?>
 </main>
 <?php require $viewsPath . '/partials/footer.php'; ?>
+<script type="module" src="<?= asset('assets/js/core/search.js') ?>"></script>
+<?php if (!empty($pageJs) && is_file(PUBLIC_PATH . '/' . $pageJs)): ?>
+<script type="module" src="<?= asset($pageJs) ?>"></script>
+<?php endif; ?>
 <script src="<?= asset('assets/js/core/theme.js') ?>" defer></script>
 </body>
 </html>

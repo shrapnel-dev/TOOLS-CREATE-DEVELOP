@@ -1,0 +1,10 @@
+{
+  "slug": "arabic-normalizer",
+  "tests": [
+    { "name": "توحيد الهمزات", "params": { "text": "أحمد إيمان آمن" }, "expect": { "text": "احمد ايمان امن" } },
+    { "name": "توحيد التاء المربوطة والألف المقصورة", "params": { "text": "مدرسة الهدى" }, "expect": { "text": "مدرسه الهدي" } },
+    { "name": "إزالة التشكيل والتطويل", "params": { "text": "الـمَدرَسَة" }, "expect": { "text": "المدرسه" } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } },
+    { "name": "لاتيني يبقى", "params": { "text": "Hello World" }, "expect": { "text": "Hello World" } }
+  ]
+}

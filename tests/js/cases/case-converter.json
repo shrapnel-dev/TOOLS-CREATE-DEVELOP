@@ -1,0 +1,12 @@
+{
+  "slug": "case-converter",
+  "tests": [
+    { "name": "كبير", "params": { "text": "Hello World", "mode": "upper" }, "expect": { "text": "HELLO WORLD" } },
+    { "name": "صغير", "params": { "text": "Hello World", "mode": "lower" }, "expect": { "text": "hello world" } },
+    { "name": "عنوان", "params": { "text": "hello world", "mode": "title" }, "expect": { "text": "Hello World" } },
+    { "name": "camel", "params": { "text": "hello_world test", "mode": "camel" }, "expect": { "text": "helloWorldTest" } },
+    { "name": "snake", "params": { "text": "Hello World", "mode": "snake" }, "expect": { "text": "hello_world" } },
+    { "name": "فارغ", "params": { "text": "", "mode": "upper" }, "expect": { "error": true } },
+    { "name": "عربي يبقى كما هو", "params": { "text": "مرحبا العالم", "mode": "upper" }, "expect": { "text": "مرحبا العالم" } }
+  ]
+}

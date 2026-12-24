@@ -1,0 +1,10 @@
+{
+  "slug": "sort-lines",
+  "tests": [
+    { "name": "أبجدي", "params": { "text": "ب\nأ\nج", "mode": "asc" }, "expect": { "text": "أ\nب\nج" } },
+    { "name": "عكسي", "params": { "text": "أ\nب\nج", "mode": "desc" }, "expect": { "text": "ج\nب\nأ" } },
+    { "name": "بالطول", "params": { "text": "طويل\nقص\nوسط", "mode": "length" }, "expect": { "text": "قص\nوسط\nطويل" } },
+    { "name": "فارغ", "params": { "text": "", "mode": "asc" }, "expect": { "error": true } },
+    { "name": "خلط يحافظ على العناصر", "params": { "text": "أ\nب\nج\nد", "mode": "random" }, "expect": { "lines": 4 } }
+  ]
+}

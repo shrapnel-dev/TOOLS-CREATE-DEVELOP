@@ -1,0 +1,9 @@
+{
+  "slug": "prefix-suffix",
+  "tests": [
+    { "name": "بادئة ولاحقة", "params": { "text": "أ\nب", "prefix": "- ", "suffix": " !", "skipEmpty": true }, "expect": { "text": "- أ !\n- ب !" } },
+    { "name": "تخطي فارغ", "params": { "text": "أ\n\nب", "prefix": "[", "skipEmpty": true }, "expect": { "text": "[أ\n\n[ب" } },
+    { "name": "ترقيم الفراغ", "params": { "text": "أ\n\nب", "prefix": "[", "skipEmpty": false }, "expect": { "text": "[أ\n[\n[ب" } },
+    { "name": "فارغ", "params": { "text": "", "prefix": "x" }, "expect": { "error": true } }
+  ]
+}

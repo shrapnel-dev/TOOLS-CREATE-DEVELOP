@@ -1,0 +1,9 @@
+{
+  "slug": "remove-line-breaks",
+  "tests": [
+    { "name": "سطر واحد", "params": { "text": "س1\nس2\nس3", "mode": "single" }, "expect": { "text": "س1 س2 س3" } },
+    { "name": "فقرات", "params": { "text": "س1\nس2\n\nس3\nس4", "mode": "paragraph" }, "expect": { "text": "س1 س2\n\nس3 س4" } },
+    { "name": "فارغ", "params": { "text": "", "mode": "single" }, "expect": { "error": true } },
+    { "name": "أسطر بدون تغيير جوهري", "params": { "text": "س1", "mode": "single" }, "expect": { "text": "س1" } }
+  ]
+}

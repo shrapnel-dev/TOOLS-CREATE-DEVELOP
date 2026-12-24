@@ -1,0 +1,10 @@
+{
+  "slug": "slug-generator",
+  "tests": [
+    { "name": "عنوان لاتيني", "params": { "text": "Hello World! 2024", "lang": "en" }, "expect": { "text": "hello-world-2024" } },
+    { "name": "عنوان عربي slug عربي", "params": { "text": "مرحبا بالعالم", "lang": "ar" }, "expect": { "text": "مرحبا-بالعالم" } },
+    { "name": "عربي إلى لاتيني مرفوض بوضوح", "params": { "text": "مرحبا", "lang": "en" }, "expect": { "error": true } },
+    { "name": "فارغ", "params": { "text": "", "lang": "en" }, "expect": { "error": true } },
+    { "name": "تشكيل وتطويل", "params": { "text": "الـمَدرَسَة", "lang": "ar" }, "expect": { "text": "المدرسة" } }
+  ]
+}

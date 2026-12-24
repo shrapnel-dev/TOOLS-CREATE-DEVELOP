@@ -15,6 +15,7 @@ final class View
         if (!is_file($file)) {
             throw new RuntimeException("View not found: {$viewName}");
         }
+        $data['viewsPath'] = $this->viewsPath;
         extract($data, EXTR_SKIP);
         ob_start();
         require $file;

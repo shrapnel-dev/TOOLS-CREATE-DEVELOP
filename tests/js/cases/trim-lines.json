@@ -1,0 +1,8 @@
+{
+  "slug": "trim-lines",
+  "tests": [
+    { "name": "تنظيف مع إزالة فارغ", "params": { "text": "  أ  \n\n  ب ", "removeEmpty": true }, "expect": { "text": "أ\nب" } },
+    { "name": "إبقاء الأسطر الفارغة", "params": { "text": " أ \n\n ب ", "removeEmpty": false }, "expect": { "text": "أ\n\nب" } },
+    { "name": "فارغ", "params": { "text": "", "removeEmpty": true }, "expect": { "error": true } }
+  ]
+}

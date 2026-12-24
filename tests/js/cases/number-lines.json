@@ -1,0 +1,10 @@
+{
+  "slug": "number-lines",
+  "tests": [
+    { "name": "ترقيم عادي", "params": { "text": "أ\nب", "start": 1, "step": 1, "format": "plain" }, "expect": { "text": "1. أ\n2. ب" } },
+    { "name": "بداية وخطوة", "params": { "text": "أ\nب\nج", "start": 5, "step": 2, "format": "plain" }, "expect": { "text": "5. أ\n7. ب\n9. ج" } },
+    { "name": "صيغة أقواس", "params": { "text": "أ", "start": 1, "step": 1, "format": "brackets" }, "expect": { "text": "[1] أ" } },
+    { "name": "خطوة سالبة", "params": { "text": "أ\nب", "start": 3, "step": -1, "format": "dots" }, "expect": { "text": "3) أ\n2) ب" } },
+    { "name": "فارغ", "params": { "text": "", "start": 1 }, "expect": { "error": true } }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "caesar-cipher",
+  "tests": [
+    { "name": "تشفير إزاحة 3", "params": { "text": "abc xyz", "shift": 3, "mode": "encode" }, "expect": { "text": "def abc" } },
+    { "name": "فك تشفير", "params": { "text": "def abc", "shift": 3, "mode": "decode" }, "expect": { "text": "abc xyz" } },
+    { "name": "حروف كبيرة", "params": { "text": "XYZ", "shift": 3, "mode": "encode" }, "expect": { "text": "ABC" } },
+    { "name": "إزاحة سالبة", "params": { "text": "abc", "shift": -1, "mode": "encode" }, "expect": { "text": "zab" } },
+    { "name": "فارغ", "params": { "text": "", "shift": 3 }, "expect": { "error": true } }
+  ]
+}

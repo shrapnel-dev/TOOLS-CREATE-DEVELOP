@@ -5,7 +5,7 @@ declare(strict_types=1);
 define('ROOT', dirname(__DIR__));
 define('PUBLIC_PATH', __DIR__);
 
-ini_set('display_errors', '0');
+ini_set('display_errors', getenv('APP_DEBUG') ? '1' : '0');
 ini_set('log_errors', '1');
 
 spl_autoload_register(function (string $class): void {
@@ -36,6 +36,17 @@ $path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
 
 $router = new Router();
 $router->get('/', fn() => $controller->home());
+$router->get('/labs', fn() => $controller->labs());
+$router->get('/lab/{lab}', fn($path, $m) => $controller->lab($m['lab']));
+$router->get('/tools', fn() => $controller->toolsIndex());
+$router->get('/tools/{slug}', fn($path, $m) => $controller->tool($m['slug']));
+$router->get('/search', fn() => $controller->search());
+$router->get('/about', fn() => $controller->about());
+$router->get('/privacy', fn() => $controller->privacy());
+$router->get('/settings', fn() => $controller->settings());
+$router->get('/favorites', fn() => $controller->favorites());
+$router->get('/history', fn() => $controller->history());
+$router->get('/registry.json', fn() => $controller->registryJson());
 $router->get('/404', fn() => $controller->notFound());
 
 $result = $router->dispatch($path);

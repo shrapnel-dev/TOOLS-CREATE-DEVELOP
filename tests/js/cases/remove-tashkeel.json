@@ -1,0 +1,11 @@
+{
+  "slug": "remove-tashkeel",
+  "tests": [
+    { "name": "إزالة تشكيل", "params": { "text": "المَدْرَسَةُ" }, "expect": { "text": "المدرسة" } },
+    { "name": "تشكيل كامل", "params": { "text": "بِسْمِ اللَّهِ" }, "expect": { "text": "بسم الله" } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } },
+    { "name": "بدون تشكيل لا يتغير", "params": { "text": "نص عادي" }, "expect": { "text": "نص عادي" } },
+    { "name": "إزالة التطويل", "params": { "text": "المــدرســة", "stripTatweel": true }, "expect": { "text": "المدرسة" } },
+    { "name": "علامات الوقف محفوظة", "params": { "text": "مَرحباً!" }, "expect": { "text": "مرحبا!" } }
+  ]
+}

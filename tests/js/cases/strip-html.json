@@ -1,0 +1,10 @@
+{
+  "slug": "strip-html",
+  "tests": [
+    { "name": "إزالة وسوم", "params": { "text": "<p>مرحبا <b>عالم</b></p>" }, "expect": { "text": "مرحبا عالم" } },
+    { "name": "إزالة سكربت كاملة", "params": { "text": "a<script>alert(1)</script>b" }, "expect": { "text": "ab" } },
+    { "name": "كيانات", "params": { "text": "&lt;p&gt;&amp;&nbsp;" }, "expect": { "text": "<p>&" } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } },
+    { "name": "XSS يظهر كنص", "params": { "text": "<img src=x onerror=alert(1)> Aman" }, "expect": { "text": "Aman" } }
+  ]
+}

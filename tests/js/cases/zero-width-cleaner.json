@@ -1,0 +1,9 @@
+{
+  "slug": "zero-width-cleaner",
+  "tests": [
+    { "name": "إزالة صفر عرض", "params": { "text": "أ\u200Bب\u200Cج" }, "expect": { "text": "أبج", "removed": 2, "codes": ["U+200B", "U+200C"] } },
+    { "name": "لا أحرف خفية", "params": { "text": "نص عادي" }, "expect": { "text": "نص عادي", "removed": 0 } },
+    { "name": "فارغ", "params": { "text": "" }, "expect": { "error": true } },
+    { "name": "BOM", "params": { "text": "\uFEFFمرحبا" }, "expect": { "text": "مرحبا", "removed": 1 } }
+  ]
+}

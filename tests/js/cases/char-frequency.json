@@ -1,0 +1,73 @@
+{
+  "slug": "char-frequency",
+  "tests": [
+    {
+      "name": "تكرار بسيط",
+      "params": {
+        "text": "أب أ"
+      },
+      "expect": {
+        "text": "أ: 2 (66.7%)\nب: 1 (33.3%)"
+      }
+    },
+    {
+      "name": "تجاهل الفراغ",
+      "params": {
+        "text": "a a"
+      },
+      "expect": {
+        "entries": [
+          {
+            "char": "a",
+            "count": 2,
+            "percent": 100
+          }
+        ]
+      }
+    },
+    {
+      "name": "فارغ",
+      "params": {
+        "text": ""
+      },
+      "expect": {
+        "error": true
+      }
+    },
+    {
+      "name": "عربي",
+      "params": {
+        "text": "مرحبا"
+      },
+      "expect": {
+        "entries": [
+          {
+            "char": "ا",
+            "count": 1,
+            "percent": 20
+          },
+          {
+            "char": "ب",
+            "count": 1,
+            "percent": 20
+          },
+          {
+            "char": "ح",
+            "count": 1,
+            "percent": 20
+          },
+          {
+            "char": "ر",
+            "count": 1,
+            "percent": 20
+          },
+          {
+            "char": "م",
+            "count": 1,
+            "percent": 20
+          }
+        ]
+      }
+    }
+  ]
+}
